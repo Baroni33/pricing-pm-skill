@@ -1,165 +1,163 @@
 # pricing-pm-skill
 
-**Skill para Claude Code** voltado a PMs que desenvolvem ou gerenciam plataformas
-de pricing para o varejo — com foco especial no varejo brasileiro.
+**Claude Code skill** for PMs developing or managing pricing platforms for
+retail — with special focus on Brazilian retail.
 
-Licença: [CC BY-SA 4.0](LICENSE.md) · Autor: Silvio Baroni · https://www.linkedin.com/in/silviobaroni/
-
----
-
-## O que é este skill
-
-Um skill de domínio de pricing para o [Claude Code](https://claude.ai/code) que
-transforma o Claude num parceiro de raciocínio especialista para PMs de plataformas
-de pricing.
-
-O skill cobre:
-- Avaliação e refinamento de features de pricing
-- Diagnóstico de problemas de produto relacionados a preço
-- Interpretação de métricas e KPIs de pricing
-- Análise de gaps competitivos em ferramentas de pricing
-- Decisões de roadmap com embasamento canônico
-- Especificidades do varejo brasileiro (tributação, PMZ, margens, KVIs)
-
-**O que diferencia este skill de um prompt genérico:**
-1. Base canônica rastreável — conceitos extraídos de 9 livros técnicos de pricing
-   e pesquisa web complementar, com fontes declaradas
-2. Especificidade brasileira — PMZ, ICMS-ST, PIS/COFINS por regime, benchmarks
-   setoriais BR — ausente em qualquer skill genérico
-3. Consciência de gap de mercado — análise de 20 ferramentas de pricing com gaps
-   sistêmicos identificados, útil para decisões de diferenciação de produto
+License: [CC BY-SA 4.0](LICENSE.md) · Author: Silvio Baroni · [LinkedIn](https://www.linkedin.com/in/silviobaroni/)
 
 ---
 
-## Estrutura do skill
+## What is this skill
+
+A pricing domain skill for [Claude Code](https://claude.ai/code) that turns
+Claude into an expert reasoning partner for pricing platform PMs.
+
+The skill covers:
+- Evaluation and refinement of pricing features
+- Diagnosis of product problems related to pricing
+- Interpretation of pricing metrics and KPIs
+- Competitive gap analysis in pricing tools
+- Roadmap decisions grounded in canonical knowledge
+- Brazilian retail specifics (taxation, PMZ, margins, KVIs, benchmarks)
+
+**What differentiates this skill from a generic prompt:**
+1. Traceable canonical base — concepts extracted from 9 technical pricing books
+   and complementary web research, with declared sources
+2. Brazilian specificity — PMZ, ICMS-ST, PIS/COFINS by tax regime, sector
+   benchmarks — absent from any generic skill
+3. Market gap awareness — analysis of 20 pricing tools with identified systemic
+   gaps, useful for product differentiation decisions
+
+---
+
+## Repository structure
 
 ```
 pricing-pm-skill/
-  SKILL.md                ← protocolo principal (lido automaticamente pelo Claude Code)
-  pricing_kb_core.md      ← conhecimento canônico de pricing (18 domínios)
-  pricing_competitive.md  ← mapa competitivo de 20 ferramentas + gaps de mercado
-  pricing_brazil.md       ← especificidades do varejo brasileiro
+  SKILL.md                ← main protocol (automatically read by Claude Code)
+  pricing_kb_core.md      ← canonical pricing knowledge (18 domains)
+  pricing_competitive.md  ← competitive map of 20 tools + market gaps
+  pricing_brazil.md       ← Brazilian retail specifics (bilingual EN/PT)
 ```
 
 ---
 
-## Instalação no Claude Code
+## Installation in Claude Code
 
-### Opção 1 — Clone direto
+### Option 1 — Direct clone
 
 ```bash
 cd /mnt/skills/user
 git clone https://github.com/Baroni33/pricing-pm-skill pricing-pm
 ```
 
-### Opção 2 — Download manual
+### Option 2 — Manual download
 
-Baixe os quatro arquivos e coloque em `/mnt/skills/user/pricing-pm/`.
+Download the four files and place them in `/mnt/skills/user/pricing-pm/`.
 
-### Verificando a instalação
+### Verifying installation
 
-No Claude Code, o skill aparece automaticamente quando o contexto da conversa
-é identificado como relacionado a pricing de produto. Você também pode ativá-lo
-explicitamente com:
+In Claude Code, the skill appears automatically when the conversation context
+is identified as related to product pricing. You can also activate it explicitly:
 
 ```
-Use o skill pricing-pm para [sua tarefa]
-```
-
----
-
-## Como usar
-
-O skill funciona como parceiro de raciocínio — você traz o problema, ele traz
-profundidade de domínio. Exemplos de uso:
-
-**Avaliando uma feature:**
-```
-Estou pensando em adicionar simulação de promoção na plataforma. O usuário 
-define um desconto e vê o impacto estimado em volume e margem. Faz sentido?
-O que devo considerar?
-```
-
-**Tomando uma decisão de produto:**
-```
-Devo priorizar pricing por cluster de lojas ou pricing por loja individual?
-O cliente tem 150 lojas em 8 estados.
-```
-
-**Interpretando uma métrica:**
-```
-O índice de competitividade médio das categorias destino está em 108.
-O que isso indica e como devo reagir como produto?
-```
-
-**Entendendo um conceito:**
-```
-O que é price realization e como isso se aplica a uma plataforma de pricing
-para varejo físico?
+Use the pricing-pm skill for [your task]
 ```
 
 ---
 
-## Base de conhecimento
+## How to use
 
-O skill foi construído a partir de:
+The skill works as a reasoning partner — you bring the problem, it brings domain
+depth. Usage examples:
 
-**Livros canônicos de pricing:**
+**Evaluating a feature:**
+```
+I'm thinking of adding a promotion simulation to the platform. The user sets
+a discount and sees the estimated impact on volume and margin. Does it make
+sense? What should I consider?
+```
+
+**Making a product decision:**
+```
+Should I prioritize pricing by store cluster or by individual store?
+The client has 150 stores across 8 states.
+```
+
+**Interpreting a metric:**
+```
+The average competitive index for destination categories is at 108.
+What does this indicate and how should I react as a product manager?
+```
+
+**Understanding a concept:**
+```
+What is price realization and how does it apply to a physical retail
+pricing platform?
+```
+
+---
+
+## Knowledge base
+
+The skill was built from:
+
+**Canonical pricing books:**
 - Simon, H. *Confessions of the Pricing Man*
-- Phillips, R.L. *Pricing and Revenue Optimization* (2ª ed.)
+- Phillips, R.L. *Pricing and Revenue Optimization* (2nd ed.)
 - Simon, H. *True Profit!*
-- Özer, Ö.; Phillips, R.L. (orgs.) *The Oxford Handbook of Pricing Management*
+- Özer, Ö.; Phillips, R.L. (eds.) *The Oxford Handbook of Pricing Management*
 - Nagle, T.T.; Müller, G. *The Strategy and Tactics of Pricing*
 - Simon, H.; Fassnacht, M. *Price Management*
 - Talluri, K.T.; van Ryzin, G.J. *The Theory and Practice of Revenue Management*
 - Cohen, M.C. et al. *Demand Prediction in Retail*
-- Rao, V.R. (org.) *Handbook of Pricing Research in Marketing*
+- Rao, V.R. (ed.) *Handbook of Pricing Research in Marketing*
 
-**Pesquisa web complementar (mar/2026):**
+**Complementary web research (Mar/2026):**
 McKinsey, BCG, NielsenIQ, Simon-Kucher, Pricefx, Zilliant, Blue Yonder,
-CONFAZ, ABRAS, ABRAFARMA, SBVC, IEMI e outros.
+CONFAZ, ABRAS, ABRAFARMA, SBVC, IEMI and others.
 
-**Análise competitiva de ferramentas (mar/2026):**
-20 plataformas de pricing mapeadas por pesquisa pública de 5 modelos de IA
-(GPT, Gemini, Grok, DeepSeek, Claude), validada contra fontes oficiais.
+**Competitive tool analysis (Mar/2026):**
+20 pricing platforms mapped through public research from 5 AI models
+(GPT, Gemini, Grok, DeepSeek, Claude), validated against official sources.
 
 ---
 
-## Contribuindo
+## Contributing
 
-Leia o [CONTRIBUTING.md](CONTRIBUTING.md) antes de abrir um PR.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR.
 
-O princípio básico: toda afirmação factual precisa de fonte primária verificável.
-Conhecimento sem rastreabilidade não entra.
+The core principle: every factual claim needs a verifiable primary source.
+Knowledge without traceability does not get merged.
 
-**Contribuições prioritárias:**
-- Novos domínios de pricing (revenue management, SaaS/assinaturas, serviços)
-- Expansão para outros mercados LATAM
-- Ferramentas de pricing não cobertas na análise competitiva
-- Benchmarks setoriais verificáveis de varejo brasileiro
+**Priority contributions:**
+- New pricing domains (revenue management, SaaS/subscriptions, services)
+- Expansion to other LATAM markets
+- Pricing tools not covered in the competitive analysis
+- Verifiable sector benchmarks for Brazilian or LATAM retail
 
 ---
 
 ## Roadmap
 
-- [ ] v1.0 — Skill base: PM de plataforma de pricing (atual)
-- [ ] v1.1 — Enriquecimento com fontes oficiais BR (CONFAZ, ABRAS, ABRAFARMA)
-- [ ] v2.0 — Skill de estratégia de pricing (usuário final do produto)
-- [ ] v2.1 — Skill de pricing por canal
-- [ ] v2.2 — Skill de governança de pricing
+- [x] v1.0 — Base skill: Pricing platform PM
+- [ ] v1.1 — Enrichment with official Brazilian sources (CONFAZ, ABRAS, ABRAFARMA)
+- [ ] v2.0 — Pricing strategy skill (product end-user)
+- [ ] v2.1 — Channel pricing skill
+- [ ] v2.2 — Pricing governance skill
 
 ---
 
-## Licença
+## License
 
 [Creative Commons Attribution-ShareAlike 4.0 International](LICENSE.md)
 
-Você pode usar, adaptar e distribuir este skill livremente, inclusive
-comercialmente, desde que:
-1. Dê crédito ao autor original
-2. Distribua derivados sob a mesma licença
+You may use, adapt and distribute this skill freely, including commercially,
+provided that:
+1. You give credit to the original author
+2. You distribute derivatives under the same license
 
 ---
 
-*Construído com base em 9 livros canônicos de pricing, pesquisa web
-complementar e análise competitiva de 20 ferramentas de pricing para varejo.*
+*Built from 9 canonical pricing books, complementary web research and competitive
+analysis of 20 retail pricing tools.*

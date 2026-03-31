@@ -1,307 +1,309 @@
-# Pricing Competitive Map — Ferramentas de Pricing (mar/2026)
+# Pricing Competitive Map — Pricing Tools (Mar/2026)
 
-> Síntese do Domínio 20. Base: pesquisa pública de 5 modelos de IA (GPT, Gemini,
-> Grok, DeepSeek, Claude) sobre 20 ferramentas, validada contra sites oficiais,
-> G2, Capterra e Gartner. Status: ✅ Confirmado / ⚠️ Parcial / ❌ Não localizado.
+> Synthesis of Domain 20. Base: public research from 5 AI models (GPT, Gemini,
+> Grok, DeepSeek, Claude) on 20 tools, validated against official websites,
+> G2, Capterra and Gartner. Status: ✅ Confirmed / ⚠️ Partial / ❌ Not located.
 
 ---
 
-## Classificação de status de capacidade
+## Capability status classification
 
-| Status | Significado |
+| Status | Meaning |
 |---|---|
-| ✅ | Evidência pública clara em site oficial, help center ou caso documentado |
-| ⚠️ | Evidência existe mas sem módulo dedicado ou profundidade suficiente |
-| ❌ | Ausência de evidência pública verificável |
+| ✅ | Clear public evidence in official site, help center or documented case study |
+| ⚠️ | Evidence exists but without dedicated module or sufficient depth |
+| ❌ | No verifiable public evidence found |
 
-**Distinção crítica preservada em toda análise:**
-- Motor de regras ≠ otimização por IA/ML
-- Monitoramento competitivo ≠ otimização de preço
-- Promoção de consumidor ≠ rebate/agreement B2B
+**Critical distinctions preserved throughout:**
+- Rule engine ≠ AI/ML optimization
+- Competitive monitoring ≠ price optimization
+- Consumer promotion ≠ B2B rebate/agreement management
 
 ---
 
-## Categoria 1 — Ciclo completo (base + promoção + markdown)
+## Category 1 — Full lifecycle (base + promotion + markdown)
 
-> Ferramentas que cobrem os três horizontes de pricing em uma plataforma.
+> Tools covering all three pricing horizons in one platform.
 
 ### Revionics (Aptos)
-**Posicionamento:** Enterprise retail global — grocery, specialty, omnichannel.
-Clientes: Coop Alleanza 3.0 (350 lojas), Panda Retail, Tractor Supply.
+**Positioning:** Global enterprise retail — grocery, specialty, omnichannel.
+Clients: Coop Alleanza 3.0 (350 stores), Panda Retail, Tractor Supply.
 
-| Capacidade | Status |
+| Capability | Status |
 |---|---|
-| Otimização de preço base com IA/ML | ✅ |
-| Otimização de promoções | ✅ |
-| Otimização de markdown/clearance | ✅ |
-| Pricing por loja / zona de preço | ✅ |
-| Simulações what-if / cenários | ✅ |
-| Monitoramento competitivo (crawling nativo) | ⚠️ — depende de dados externos |
-| Workflow de aprovação / governança | ⚠️ — não documentado publicamente |
-| Coleta de preço em loja física | ❌ |
+| Base price optimization with AI/ML | ✅ |
+| Promotion optimization | ✅ |
+| Markdown/clearance optimization | ✅ |
+| Pricing by store / price zone | ✅ |
+| What-if simulations / scenarios | ✅ |
+| Competitive monitoring (native crawling) | ⚠️ — requires external data |
+| Approval workflow / governance | ⚠️ — not publicly documented |
+| In-store price collection | ❌ |
 
-**KPIs:** profit lift, ROI de promoções, sell-through, price perception index.
-**Diferencial:** Conversational Analytics (GenAI + RAG) lançado jan/2025.
+**KPIs:** profit lift, promotion ROI, sell-through, price perception index.
+**Differentiator:** Conversational Analytics (GenAI + RAG) launched Jan/2025.
 
 ---
 
 ### Profimetrics (itim)
-**Posicionamento:** Mid-market a enterprise — grocery, non-food, farmácias.
-**Destaque:** **Brasil é mercado declarado** — clientes incluem Grupo Mateus,
+**Positioning:** Mid-market to enterprise — grocery, non-food, pharmacies.
+**Note:** **Brazil is a declared market** — clients include Grupo Mateus,
 Grupo Amigão, Coop BR, Makro, Eroski.
 
-| Capacidade | Status |
+| Capability | Status |
 |---|---|
-| Otimização de preço base com IA/ML | ✅ |
-| Otimização de promoções | ✅ |
-| Otimização de markdown/clearance | ✅ |
-| Pricing por loja / zona de preço | ✅ |
-| Simulações what-if / cenários | ✅ |
-| Workflow de aprovação / governança | ✅ |
-| Monitoramento competitivo (crawling nativo) | ⚠️ |
-| API para execução de preços | ❌ — não localizado publicamente |
-| Coleta de preço em loja física | ❌ |
+| Base price optimization with AI/ML | ✅ |
+| Promotion optimization | ✅ |
+| Markdown/clearance optimization | ✅ |
+| Pricing by store / zone | ✅ |
+| What-if simulations / scenarios | ✅ |
+| Approval workflow / governance | ✅ |
+| Competitive monitoring (native crawling) | ⚠️ |
+| API for price execution | ❌ — not publicly located |
+| In-store price collection | ❌ |
 
-**KPIs documentados:** gross margin improvement (19%→25% em grocer $1.5bn / 6 anos),
-sell-through, promo uplift, revenue lift (2–10%).
+**Documented KPIs:** gross margin improvement (19%→25% in $1.5bn grocer over 6
+years), sell-through, promo uplift, revenue lift (2–10%).
 
 ---
 
 ### Competera
-**Posicionamento:** Enterprise/mid-market omnichannel — grocery, eletrônicos.
-Clientes: Unilever, Starboard Cruise Services/LVMH.
+**Positioning:** Enterprise/mid-market omnichannel — grocery, electronics.
+Clients: Unilever, Starboard Cruise Services/LVMH.
 
-| Capacidade | Status |
+| Capability | Status |
 |---|---|
-| Otimização de preço base com IA/ML | ✅ — deep learning, 930 modelos/cliente |
-| Otimização de promoções | ✅ |
-| Otimização de markdown/clearance | ✅ |
-| Monitoramento competitivo (crawling nativo) | ✅ — atualização 2h, 99% SLA |
-| Pricing por loja / zona | ✅ — store-level lançado jan/2025 |
-| Simulações what-if / cenários | ✅ |
-| Workflow de aprovação / governança | ⚠️ |
-| Coleta de preço em loja física | ❌ |
+| Base price optimization with AI/ML | ✅ — deep learning, 930 models/client |
+| Promotion optimization | ✅ |
+| Markdown/clearance optimization | ✅ |
+| Competitive monitoring (native crawling) | ✅ — 2h updates, 99% SLA |
+| Pricing by store / zone | ✅ — store-level launched Jan/2025 |
+| What-if simulations / scenarios | ✅ |
+| Approval workflow / governance | ⚠️ |
+| In-store price collection | ❌ |
 
-**KPIs:** recuperação de lucro +6% médio, redução de tempo de repricing 90%.
+**KPIs:** profit recovery +6% average, repricing time reduction 90%.
 
 ---
 
 ### Blue Yonder (JDA Pricing)
-**Posicionamento:** Enterprise global — supply chain + pricing integrados.
-Clientes: Walmart, Walgreens, HEINEKEN.
+**Positioning:** Global enterprise — integrated supply chain + pricing.
+Clients: Walmart, Walgreens, HEINEKEN.
 
-| Capacidade | Status |
+| Capability | Status |
 |---|---|
-| Otimização de preço base com IA/ML | ✅ — 200+ fatores de demanda |
-| Otimização de promoções | ✅ |
-| Otimização de markdown/clearance | ✅ |
-| Pricing por loja / zona | ✅ |
-| Monitoramento competitivo (crawling nativo) | ❌ |
-| Workflow de aprovação / governança | ⚠️ |
-| Coleta de preço em loja física | ❌ |
+| Base price optimization with AI/ML | ✅ — 200+ demand factors |
+| Promotion optimization | ✅ |
+| Markdown/clearance optimization | ✅ |
+| Pricing by store / zone | ✅ |
+| Competitive monitoring (native crawling) | ❌ |
+| Approval workflow / governance | ⚠️ |
+| In-store price collection | ❌ |
 
-**Atenção:** pricing é módulo dentro de plataforma massiva de supply chain.
-Custo de implementação > $100K/ano. Complexidade de integração muito alta.
+**Note:** Pricing is a module within a massive supply chain platform.
+Implementation cost > $100K/year. Very high integration complexity.
 
 ---
 
-## Categoria 2 — Enterprise PO&M / B2B
+## Category 2 — Enterprise PO&M / B2B
 
-> Plataformas de price optimization & management para B2B. **Nenhuma é adequada
-> para varejo B2C** — markdown sazonal, promoção ao consumidor e gestão de gôndola
-> estão fora de escopo.
+> Price optimization & management platforms for B2B. **None are suitable for
+> B2C retail** — seasonal markdown, consumer promotions and gondola management
+> are all out of scope.
 
 ### Pricefx
-**Posicionamento:** Manufacturing, distribution, B2B enterprise. SAP Endorsed App.
-**Benchmark de documentação:** knowledge base público mais completo do mercado.
+**Positioning:** Manufacturing, distribution, B2B enterprise. SAP Endorsed App.
+**Documentation benchmark:** most complete public knowledge base in the market.
 
-| Capacidade | Status |
+| Capability | Status |
 |---|---|
-| Otimização de preço base com IA/ML | ✅ — 125+ AI agents |
-| Simulações what-if / cenários | ✅ |
-| Motor de regras | ✅ |
-| Workflow de aprovação / governança | ✅ — melhor documentado do mercado |
-| Analytics e dashboards | ✅ |
-| Integração com ERP | ✅ — SAP S/4HANA Premium Certified |
-| API para execução | ✅ — REST JSON-based |
-| Otimização de markdown/clearance | ❌ — B2B, fora de escopo |
-| Monitoramento competitivo (crawling) | ⚠️ |
-| Pricing por loja / zona | ❌ |
-| Coleta física PDV | ❌ |
+| Base price optimization with AI/ML | ✅ — 125+ AI agents |
+| What-if simulations / scenarios | ✅ |
+| Rule engine | ✅ |
+| Approval workflow / governance | ✅ — best documented in the market |
+| Analytics and dashboards | ✅ |
+| ERP integration | ✅ — SAP S/4HANA Premium Certified |
+| API for execution | ✅ — REST JSON-based |
+| Markdown/clearance optimization | ❌ — B2B, out of scope |
+| Competitive monitoring (crawling) | ⚠️ |
+| Pricing by store / zone | ❌ |
+| Physical PDV collection | ❌ |
 
-**KPIs:** margin improvement 8,4% médio; price realization; price waterfall.
-**Pricefx como referência:** use para benchmark de governança, workflow e APIs.
+**KPIs:** 8.4% average margin improvement; price realization; price waterfall.
+**Use Pricefx as reference** for governance, workflow and API benchmarking.
 
 ---
 
 ### PROS Smart POM / Conga
-**Posicionamento:** B2B enterprise — manufacturing, distribution.
-**Nota:** PROS B2B renomeado para Conga em 2025 — risco de roadmap durante transição.
+**Positioning:** B2B enterprise — manufacturing, distribution.
+**Note:** PROS B2B renamed to Conga in 2025 — roadmap risk during transition.
 
-Forte em: governança, workflows multi-step, APIs real-time (dezenas de milhões de
-price requests/dia), integração ERP/CRM/CPQ.
-Fraco em: tudo de varejo B2C — promoção, markdown, pricing por loja.
+Strong in: governance, multi-step workflows, real-time APIs (tens of millions of
+price requests/day), ERP/CRM/CPQ integration.
+Weak in: all B2C retail — promotion, markdown, store-level pricing.
 
 ---
 
 ### Zilliant
-**Posicionamento:** B2B pricing lifecycle management — manufacturing, distribution.
+**Positioning:** B2B pricing lifecycle management — manufacturing, distribution.
 
-Forte em: price optimization com ML, scenarios com GenAI (linguagem natural),
-governance, APIs (Real-Time Pricing Engine).
-Fraco em: varejo B2C em geral.
+Strong in: ML price optimization, GenAI scenarios (natural language), governance,
+APIs (Real-Time Pricing Engine).
+Weak in: B2C retail in general.
 
 ---
 
-## Categoria 3 — Monitoramento competitivo e repricing
+## Category 3 — Competitive monitoring and repricing
 
-> **Aviso crítico:** Todas as ferramentas desta categoria fazem repricing baseado
-> em regras — **não realizam otimização de preço por elasticidade de demanda**.
-> Monitoramento + regra automática ≠ pricing optimization.
+> **Critical warning:** All tools in this category do **rule-based repricing —
+> they do not perform price optimization by demand elasticity**. Monitoring +
+> automatic rule ≠ pricing optimization.
 
 ### Wiser Solutions
-Destaque único: **in-store intelligence** — field audits em lojas físicas (10K+
-lojas). Único player global com coleta física em escala documentada.
-Forte em: monitoramento web (14B produtos/dia), dashboards, APIs.
-Fraco em: otimização real, promoção, markdown, workflow.
+Unique differentiator: **in-store intelligence** — physical field audits (10K+
+stores). Only global player with documented large-scale physical collection.
+Strong in: web monitoring (14B products/day), dashboards, APIs.
+Weak in: real optimization, promotion, markdown, workflow.
 
 ### Minderest
-Destaque: **in-store price monitoring** como feature diferencial. 40+ países.
-Dynamic pricing via produto separado (Reactev) — não integrado ao monitoramento.
+Differentiator: **in-store price monitoring** as a distinctive feature. 40+
+countries. Dynamic pricing via separate product (Reactev) — not integrated
+with monitoring.
 
 ### Omnia Retail
-Forte em: Pricing Strategy Tree™ (regras), monitoramento (crawling próprio até
-por minuto), APIs. G2 Leader Winter 2026.
-Gap confirmado por usuário: "Analytics on assortment level needs to be done
-outside of Omnia".
+Strong in: Pricing Strategy Tree™ (rules), monitoring (own crawling up to per-
+minute), APIs. G2 Leader Winter 2026.
+User-confirmed gap: "Analytics on assortment level needs to be done outside
+of Omnia."
 
 ### Prisync / Price2Spy
-Ferramentas SMB de monitoramento + repricing por regra. Sem otimização.
+SMB monitoring + rule-based repricing tools. No optimization.
 
 ---
 
-## Categoria 4 — Varejo digital / marketplaces
+## Category 4 — Digital retail / marketplaces
 
 ### Quicklizard
-**Destaque:** a ferramenta desta categoria mais próxima de otimização real.
-Listada em bolsa (TASE). Clientes: Sephora, John Lewis.
+**Highlight:** closest tool in this category to real optimization.
+Listed on TASE. Clients: Sephora, John Lewis.
 
-| Capacidade | Status |
+| Capability | Status |
 |---|---|
-| Otimização de preço base com IA/ML | ✅ |
-| Otimização de promoções | ✅ |
-| Otimização de markdown/clearance | ✅ |
-| Monitoramento competitivo | ✅ |
-| Simulações (A/B testing) | ✅ |
-| Motor de regras | ✅ |
+| Base price optimization with AI/ML | ✅ |
+| Promotion optimization | ✅ |
+| Markdown/clearance optimization | ✅ |
+| Competitive monitoring | ✅ |
+| Simulations (A/B testing) | ✅ |
+| Rule engine | ✅ |
 | APIs | ✅ |
-| Workflow de aprovação | ⚠️ |
-| Coleta física | ❌ |
+| Approval workflow | ⚠️ |
+| Physical collection | ❌ |
 
 ### Repricer.com / Netrivals (Lengow)
-Especialistas em marketplace repricing (Amazon, eBay). Rule-based.
-Fora de escopo para varejo físico ou e-commerce próprio estratégico.
+Marketplace repricing specialists (Amazon, eBay). Rule-based.
+Out of scope for physical retail or strategic own e-commerce.
 
 ---
 
-## Categoria 5 — Brasil
+## Category 5 — Brazil
 
 ### InfoPrice
-**Diferencial único no Brasil:** SmartPrice — hardware patenteado de coleta
-de preços em loja física + pesquisadores em campo. 1.000 produtos em 30 min.
-Único player com escala de coleta física no Brasil.
+**Unique differentiator in Brazil:** SmartPrice — patented hardware for physical
+in-store price collection + field researchers. 1,000 products in 30 minutes.
+Only player with large-scale physical collection in Brazil.
 
-| Capacidade | Status |
+| Capability | Status |
 |---|---|
-| Otimização de preço base com IA/ML | ✅ — IPA |
-| Otimização de promoções | ✅ |
-| Monitoramento competitivo (web + físico) | ✅ |
-| Pricing por loja / cluster | ✅ |
-| Workflow de governança | ⚠️ |
-| Coleta de preço em loja física | ✅ — **capacidade core e patenteada** |
-| API para execução | ❌ — não confirmado em fontes atuais |
+| Base price optimization with AI/ML | ✅ — IPA software |
+| Promotion optimization | ✅ |
+| Competitive monitoring (web + physical) | ✅ |
+| Pricing by store / cluster | ✅ |
+| Governance workflow | ⚠️ |
+| In-store price collection | ✅ — **core and patented capability** |
+| API for execution | ❌ — not confirmed in current sources |
 
 ---
 
 ### Precifica
-Forte em monitoramento e otimização por IA. Case: Lojas MM (+24% margem / 92 dias).
-Monitoramento inclui frete por CEP. ERP integration confirmada.
-Coleta física: etiquetas eletrônicas mencionadas (Forum E-Commerce BR 2024) —
-não é modelo de pesquisadores como InfoPrice.
+Strong in monitoring and AI optimization. Case: Lojas MM (+24% margin / 92 days).
+Monitoring includes shipping by ZIP code. ERP integration confirmed.
+Physical collection: electronic shelf labels mentioned (Forum E-Commerce BR 2024)
+— not a researcher-based collection model like InfoPrice.
 
 ---
 
 ### Predify (Neogrid)
-Origem em PMEs, crescendo via aquisição pela Neogrid (supply chain).
-Destaque: **explicabilidade da IA** — mostra impacto de cada variável na decisão.
-Raro no mercado BR. Workflow de aprovação documentado (único BR).
-Gap: API não confirmada pós-aquisição.
+Origin in SMBs, growing via acquisition by Neogrid (supply chain).
+Differentiator: **AI explainability** — shows impact of each variable in the
+decision. Rare in the Brazilian market. Approval workflow documented (only BR).
+Gap: API not confirmed post-acquisition.
 
 ---
 
 ### Pricemet (PRIXSIA)
-Combina software de pricing + pesquisa de preços online e offline.
-Coleta offline com pesquisadores em campo em todo o Brasil.
-Gap: documentação pública escassa — difícil avaliar sem demo.
+Combines pricing software + online and offline price research.
+Offline collection with field researchers across Brazil.
+Gap: scarce public documentation — difficult to evaluate without a demo.
 
 ---
 
 ### Proffer
-**Nicho:** farmácias e redes farmacêuticas (80+ redes, 2.000+ lojas).
-**Diferencial único no mercado BR:** modelagem explícita de canibalismo em
-promoções — único player que documenta isso publicamente.
-Gap: API não confirmada; workflow de aprovação não localizado.
+**Niche:** pharmacies and pharmaceutical chains (80+ chains, 2,000+ stores).
+**Unique differentiator in the Brazilian market:** explicit cannibalism modeling
+in promotions — the only player that documents this publicly.
+Gap: API not confirmed; approval workflow not located.
 
 ---
 
-## Gaps sistêmicos do mercado
+## Systemic market gaps
 
-> O que nenhuma ferramenta cobre adequadamente — oportunidades reais de produto.
+> What no tool adequately covers — real product opportunities.
 
-**Gap 1 — Ciclo fechado completo**
-O ciclo ideal: monitorar → otimizar → aprovar → executar → medir causalmente →
-aprender → recalibrar. Nenhuma ferramenta documenta publicamente o ciclo inteiro
-com medição causal fechada.
+**Gap 1 — Complete closed loop**
+Ideal cycle: monitor → optimize → approve → execute → measure causally →
+learn → recalibrate. No tool publicly documents the entire cycle with closed
+causal measurement.
 
-**Gap 2 — Promoções subdocumentadas em toda a indústria**
-Mesmo quando a plataforma "faz promo", geralmente faltam:
-- Uplift incremental causal (com baseline contrafactual real)
-- ROI completo com halo e canibalização líquidos
-- Supplier funding / verba integrada
-- Pós-análise fechada com aprendizado para próxima campanha
+**Gap 2 — Promotions under-documented across the industry**
+Even when a platform "does promo," these are typically missing:
+- Causal incremental uplift (with real counterfactual baseline)
+- Full ROI with net halo and cannibalization
+- Integrated supplier funding/trade investment
+- Closed post-analysis with learning for the next campaign
 
-**Gap 3 — Monitoramento ≠ otimização**
-A maioria dos "AI pricing" do mercado entrega: crawling + alerta + regra automática
-+ seguir mercado. Isso é diferente de: elasticidade real + otimização multiobjetivo
+**Gap 3 — Monitoring ≠ real optimization**
+Most market "AI pricing" delivers: crawling + alert + automatic rule + market
+following. This is different from: real elasticity + multi-objective optimization
 + causal inference.
 
-**Gap 4 — Markdown concentrado em poucos líderes**
-Aparece convincentemente apenas em Revionics, Profimetrics, Competera, Blue Yonder
-e Quicklizard. Nos demais: ausente ou é apenas "desconto/repricing".
+**Gap 4 — Markdown concentrated in few leaders**
+Appears convincingly only in Revionics, Profimetrics, Competera, Blue Yonder
+and Quicklizard. In others: absent or just "discount/repricing."
 
-**Gap 5 — Complexidade tributária brasileira ignorada**
-Nenhuma plataforma global integra nativamente ICMS por UF, ST no cálculo de preço
-ideal, PIS/COFINS por regime ou PMZ. Gap crítico para pricing correto no Brasil.
+**Gap 5 — Brazilian tax complexity ignored**
+No global platform natively integrates ICMS by state, ST in the ideal price
+calculation, PIS/COFINS by tax regime or PMZ. Critical gap for correct pricing
+in Brazil.
 
-**Gap 6 — Canibalização em promoção de múltiplos SKUs**
-Proffer (BR) é o único player que documenta explicitamente. Nas demais, o impacto
-cruzado de uma promoção em outros SKUs não é modelado.
+**Gap 6 — Cannibalization in multi-SKU promotions**
+Proffer (BR) is the only player that explicitly documents this. In others, the
+cross-impact of a promotion on other portfolio SKUs is not modeled.
 
-**Gap 7 — Auditoria física integrada ao ciclo de pricing**
-O elo entre coleta física, preço executado, benchmark competitivo local e
-recomendação automatizada existe apenas fragmentado — InfoPrice no Brasil e
-Wiser/Minderest globalmente.
+**Gap 7 — Physical audit integrated into the pricing cycle**
+The link between physical collection, executed price, local competitive benchmark
+and automated recommendation exists only in fragments — InfoPrice in Brazil and
+Wiser/Minderest globally.
 
-**Gap 8 — Transparência de IA (glass-box)**
-A maioria opera como caixa preta. Exceções parciais: Competera (20+ fatores
-declarados), Quicklizard ("glass-box platform"), Predify (mostra impacto de cada
-variável).
+**Gap 8 — AI transparency (glass-box)**
+Most operate as black boxes. Partial exceptions: Competera (20+ declared
+factors), Quicklizard ("glass-box platform"), Predify (shows impact of each
+variable).
 
-**Gap 9 — Pricing por loja / zona real vs discurso**
-Vários vendors falam em "omnichannel" mas poucos provam zone pricing operacional
-com clustering, store-specific optimization e diferenciação robusta por praça.
+**Gap 9 — Real store/zone pricing vs marketing claims**
+Many vendors talk about "omnichannel" but few prove operational zone pricing
+with clustering, store-specific optimization and robust trade-area differentiation.
 
 **Gap 10 — Omnichannel B2B2C**
-Nenhuma ferramenta cobre adequadamente o varejista que vende B2C (consumidor
-final) e B2B (atacado, revendedores, HORECA) com estratégias diferenciadas em
-uma única plataforma.
+No tool adequately covers the retailer that sells both B2C (end consumer) and
+B2B (wholesale, resellers, HORECA) with differentiated strategies in a single
+platform.

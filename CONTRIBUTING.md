@@ -1,173 +1,169 @@
-# Guia de Contribuição — pricing-pm-skill
+# Contributing Guide — pricing-pm-skill
 
-Obrigado pelo interesse em contribuir. Este skill foi construído com rigor
-metodológico deliberado — toda afirmação precisa de fonte verificável.
-As diretrizes abaixo existem para preservar esse padrão à medida que o projeto
-cresce.
-
----
-
-## O que este skill aceita como contribuição
-
-### ✅ Bem-vindo
-
-- **Novos conceitos** com definição canônica e fonte verificável
-- **Fórmulas** ausentes ou incompletas, com referência primária
-- **Correções** de erros conceituais ou de fórmula (com justificativa)
-- **Benchmarks** de fontes verificáveis (associações setoriais, relatórios de
-  consultorias tier-1, papers acadêmicos, relatórios de resultados de empresas
-  públicas)
-- **Expansão para novos domínios** de pricing (estratégia de canal, revenue
-  management, pricing B2B, pricing de serviços) seguindo a estrutura existente
-- **Traduções** do skill para outros idiomas
-- **Ajustes no SKILL.md** que melhorem o protocolo de raciocínio ou os padrões
-  de output — com justificativa de por que a mudança melhora o resultado
-
-### ❌ Não aceito
-
-- Afirmações sem fonte verificável
-- Benchmarks de origem desconhecida ou de material de marketing de fornecedores
-  (sites de vendors não são fonte primária)
-- Conteúdo proprietário de empresas (schemas de produto, dados internos, etc.)
-- Definições baseadas exclusivamente em conhecimento de treinamento de LLMs sem
-  respaldo em fonte primária
-- Mudanças no protocolo do SKILL.md sem justificativa argumentada
+Thank you for your interest in contributing. This skill was built with deliberate
+methodological rigor — every claim needs a verifiable source. The guidelines
+below exist to preserve that standard as the project grows.
 
 ---
 
-## Padrão de fonte exigido
+## What this skill accepts as contributions
 
-Toda adição de conteúdo factual deve incluir pelo menos **uma fonte primária**
-de uma das categorias abaixo:
+### ✅ Welcome
 
-| Categoria | Exemplos |
+- **New concepts** with a canonical definition and verifiable source
+- **Missing or incomplete formulas**, with a primary reference
+- **Corrections** to conceptual or formula errors (with justification)
+- **Benchmarks** from verifiable sources (trade associations, tier-1 consultancy
+  reports, academic papers, public company financial reports)
+- **New domain expansions** for pricing (channel strategy, revenue management,
+  B2B pricing, service pricing) following the existing structure
+- **Translations** of the skill into other languages
+- **SKILL.md protocol adjustments** that improve reasoning or output patterns —
+  with justification for why the change improves results
+
+### ❌ Not accepted
+
+- Claims without a verifiable source
+- Benchmarks of unknown origin or from vendor marketing materials
+  (vendor websites are not primary sources)
+- Proprietary company content (product schemas, internal data, etc.)
+- Definitions based solely on LLM training knowledge without backing in
+  a primary source
+- SKILL.md protocol changes without argued justification
+
+---
+
+## Required source standard
+
+Every addition of factual content must include at least **one primary source**
+from one of the categories below:
+
+| Category | Examples |
 |---|---|
-| Livros técnicos | Simon, Phillips, Nagle/Müller, Oxford Handbook, Talluri/van Ryzin |
-| Papers acadêmicos | Com DOI verificável |
-| Relatórios de consultorias tier-1 | McKinsey, BCG, Bain, Oliver Wyman, Simon-Kucher |
-| Associações setoriais | ABRAS, ABRAFARMA, SBVC, IEMI, FMI, GMA, ECR |
-| Fontes oficiais (regulação/governo) | CONFAZ, SEFAZ, Receita Federal, CADE |
-| Documentação técnica verificável | Sites oficiais de ferramentas, G2, Capterra, Gartner |
-| Demonstrações financeiras públicas | Relatórios de RI de empresas listadas |
+| Technical books | Simon, Phillips, Nagle/Müller, Oxford Handbook, Talluri/van Ryzin |
+| Academic papers | With verifiable DOI |
+| Tier-1 consultancy reports | McKinsey, BCG, Bain, Oliver Wyman, Simon-Kucher |
+| Trade associations | ABRAS, ABRAFARMA, SBVC, IEMI, FMI, GMA, ECR |
+| Official sources (regulation/government) | CONFAZ, SEFAZ, Receita Federal, CADE |
+| Verifiable technical documentation | Official tool sites, G2, Capterra, Gartner |
+| Public financial statements | IR reports from listed companies |
 
-**Formato de citação mínimo:**
+**Minimum citation format:**
 ```
-Fonte: [Autor/Organização], [Título], [Ano], [URL ou DOI quando disponível]
+Source: [Author/Organization], [Title], [Year], [URL or DOI when available]
 ```
 
 ---
 
-## Como contribuir
+## How to contribute
 
-### 1. Fork e branch
+### 1. Fork and branch
 
 ```bash
-git fork https://github.com/[usuario]/pricing-pm-skill
-git checkout -b feat/nome-descritivo-da-contribuicao
+git fork https://github.com/Baroni33/pricing-pm-skill
+git checkout -b feat/descriptive-contribution-name
 ```
 
-Use prefixos descritivos na branch:
-- `feat/` — novo conteúdo
-- `fix/` — correção de erro
-- `docs/` — melhoria de documentação (README, CONTRIBUTING, etc.)
-- `refactor/` — reorganização sem mudança de conteúdo
+Use descriptive prefixes for branches:
+- `feat/` — new content
+- `fix/` — error correction
+- `docs/` — documentation improvement (README, CONTRIBUTING, etc.)
+- `refactor/` — reorganization without content change
 
-### 2. Faça as alterações
+### 2. Make changes
 
-Siga as convenções de formatação existentes nos arquivos `.md`.
+Follow the formatting conventions of existing `.md` files.
 
-Para novos conceitos, use a estrutura padrão:
+For new concepts, use the standard structure:
 
 ```markdown
-### [Número] [Nome do conceito]
+### [Number] [Concept name]
 
-**Definição:** [definição operacional ou canônica]
+**Definition:** [operational or canonical definition]
 
-**Fórmula:** [se aplicável]
+**Formula:** [if applicable]
 ```
-[fórmula em bloco de código]
-```
-
-**Benchmark / referência normativa:** [se existir; declare "Não localizado" se não houver]
-
-**Implicação de produto:** [o que isso significa para um PM de pricing]
-
-**Fonte:** [referência primária conforme padrão acima]
-
-**Observação:** [se definição não for plenamente canônica, ou se houver divergência entre fontes]
+[formula in code block]
 ```
 
-### 3. Abra um Pull Request
+**Benchmark / normative reference:** [if it exists; state "Not located" if none]
 
-Use o template abaixo no corpo do PR:
+**Product implication:** [what this means for a pricing PM]
+
+**Source:** [primary reference per standard above]
+
+**Note:** [if definition is not fully canonical, or if there is divergence
+between sources]
+```
+
+### 3. Open a Pull Request
+
+Use the template below in the PR body:
 
 ```
-## O que esta contribuição faz
+## What this contribution does
 
-[Descrição clara do que foi adicionado, corrigido ou alterado]
+[Clear description of what was added, corrected or changed]
 
-## Arquivo(s) modificado(s)
+## File(s) modified
 
 - [ ] SKILL.md
 - [ ] pricing_kb_core.md
 - [ ] pricing_competitive.md
 - [ ] pricing_brazil.md
-- [ ] Outro: ___________
+- [ ] Other: ___________
 
-## Tipo de contribuição
+## Contribution type
 
-- [ ] Novo conceito / fórmula / benchmark
-- [ ] Correção de erro
-- [ ] Expansão de domínio existente
-- [ ] Novo domínio
-- [ ] Melhoria de protocolo (SKILL.md)
-- [ ] Documentação
+- [ ] New concept / formula / benchmark
+- [ ] Error correction
+- [ ] Existing domain expansion
+- [ ] New domain
+- [ ] Protocol improvement (SKILL.md)
+- [ ] Documentation
 
-## Fonte(s) utilizada(s)
+## Source(s) used
 
-[Liste todas as fontes primárias que embasam as adições — mínimo uma por afirmação factual nova]
+[List all primary sources — minimum one per new factual claim]
 
-## Contexto adicional
+## Additional context
 
-[Qualquer informação que ajude na revisão]
+[Any information that helps with the review]
 ```
 
 ---
 
-## Processo de revisão
+## Review process
 
-O maintainer revisará o PR com foco em:
+The maintainer will review the PR focusing on:
 
-1. **Rastreabilidade das fontes** — toda afirmação nova tem fonte primária verificável?
-2. **Consistência conceitual** — a adição é coerente com o restante do domínio?
-3. **Calibração de nível** — o conteúdo está no nível certo (PM intermediário de pricing)?
-4. **Implicação de produto** — o conteúdo tem utilidade prática para decisões de produto?
+1. **Source traceability** — does every new claim have a verifiable primary source?
+2. **Conceptual consistency** — is the addition coherent with the rest of the domain?
+3. **Level calibration** — is the content at the right level (intermediate pricing PM)?
+4. **Product implication** — does the content have practical utility for product decisions?
 
-PRs sem fonte verificável serão solicitados a complementar antes de revisão.
-
----
-
-## Roadmap público
-
-Contribuições são especialmente bem-vindas nestes tópicos:
-
-- **Domínios ainda não cobertos:** revenue management avançado, pricing de
-  serviços, pricing para SaaS/assinaturas, pricing farmacêutico
-- **Expansão internacional:** especificidades de pricing para outros mercados
-  LATAM (Argentina, México, Colômbia)
-- **Ferramentas adicionais:** players de pricing não cobertos na análise
-  competitiva atual
-- **Benchmarks setoriais:** dados setoriais verificáveis de qualquer segmento
-  de varejo brasileiro ou LATAM
-- **Casos de uso no SKILL.md:** padrões de output para tipos de tarefa ainda
-  não cobertos
+PRs without a verifiable source will be asked to supplement before review.
 
 ---
 
-## Código de conduta
+## Public roadmap
 
-Este projeto segue o princípio básico de que conhecimento compartilhado deve
-ser rastreável e honesto. Contribuições que misturem afirmações verificáveis
-com especulação não sinalizada serão solicitadas a corrigir antes de merge.
+Contributions are especially welcome on these topics:
 
-Dúvidas? Abra uma issue antes de começar a trabalhar em uma contribuição grande.
+- **Domains not yet covered:** advanced revenue management, service pricing,
+  SaaS/subscription pricing, pharmaceutical pricing
+- **International expansion:** pricing specifics for other LATAM markets
+  (Argentina, Mexico, Colombia)
+- **Additional tools:** pricing players not covered in the current competitive analysis
+- **Sector benchmarks:** verifiable sector data for any Brazilian or LATAM
+  retail segment
+
+---
+
+## Code of conduct
+
+This project follows the basic principle that shared knowledge must be
+traceable and honest. Contributions that mix verifiable claims with unsignaled
+speculation will be asked to correct before merging.
+
+Questions? Open an issue before starting work on a large contribution.

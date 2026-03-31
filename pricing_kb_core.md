@@ -1,558 +1,536 @@
-# Pricing Knowledge Base — Core (v3, mar/2026)
+# Pricing Knowledge Base — Core (v3, Mar/2026)
 
-> Destilação canônica dos 18 domínios de pricing + pesquisa web complementar.
-> Fonte primária: 9 livros técnicos de pricing (Simon, Phillips, Nagle/Müller,
+> Canonical synthesis of 18 pricing domains + complementary web research.
+> Primary source: 9 technical pricing books (Simon, Phillips, Nagle/Müller,
 > Oxford Handbook, Talluri/van Ryzin, Cohen et al., Rao, Varley).
-> Complementos web indicados com [web].
+> Web-sourced additions marked with [web].
 
 ---
 
-## D1 — Fundamentos e teoria de preço
+## D1 — Pricing Fundamentals and Theory
 
-**Valor e WTP:** Preço é a captura de valor percebido pelo cliente. WTP
-(willingness to pay) é o teto — acima disso, sem transação. O objetivo de
-pricing é se aproximar do WTP sem ultrapassar o ponto de rejeição.
+**Value and WTP:** Price is the capture of customer-perceived value. WTP
+(willingness to pay) is the ceiling — above it, no transaction. The goal of
+pricing is to approach WTP without exceeding the rejection point.
 
-**Referência de preço:** Consumidores avaliam preços contra âncoras internas
-(memória) e externas (preço exibido, concorrência). Mudar a âncora muda a
-percepção sem mudar o preço. Implicação de produto: a forma como o preço é
-exibido importa tanto quanto o valor.
+**Price reference:** Consumers evaluate prices against internal anchors
+(memory) and external anchors (displayed price, competition). Changing the
+anchor changes perception without changing the price. Product implication: how
+a price is displayed matters as much as the value.
 
-**Charm pricing (9-endings):** Preços terminados em 9 reduzem percepção de
-custo via left-digit effect (processamento da esquerda para a direita). Efeito
-robusto, mas mecanismo exato ainda disputado na literatura.
+**Charm pricing (9-endings):** Prices ending in 9 reduce cost perception via
+the left-digit effect (left-to-right processing). Robust effect, but exact
+mechanism still disputed in the literature.
 
-**Fairness:** Consumidores rejeitam preços percebidos como injustos mesmo que
-WTP seja maior. Preços dinâmicos precisam de justificativa perceptível para
-não gerar backlash. Regra dual de entitlement: aumentos de custo justificam
-aumento de preço; aumentar preço por aumento de demanda não é percebido como
-justo.
+**Fairness:** Consumers reject prices perceived as unfair even when WTP is
+higher. Dynamic pricing needs a perceptible justification to avoid backlash.
+Dual entitlement rule: cost increases justify price increases; raising prices
+due to demand increases is not perceived as fair.
 
-**Preço como sinal de qualidade:** Em categorias de baixa informação, preço
-alto sinaliza qualidade. Reduzir preço pode reduzir conversão em produtos
-premium. Não há regra operacional universal — depende da categoria e do shopper.
-
----
-
-## D2 — Estruturas e modelos de precificação
-
-**Cost-plus:** Custo + markup. Método, não estratégia. Ignora WTP e
-competição. Adequado apenas como floor check, nunca como método primário.
-
-**Value-based pricing:** Preço baseado no valor percebido pelo cliente relativo
-à alternativa. Phillips: impraticável na forma pura. Nagle/Müller: viável com
-disciplina de segmentação e comunicação de valor. Consenso de produto: é o
-norte estratégico, não o método operacional direto.
-
-**Economy pricing [web]:** Posicionamento permanente de baixo preço com
-estrutura enxuta e oferta sem supérfluos. Diferente de penetration (temporário)
-e cost-plus (método). Aplicação: private label de primeiro preço, linhas
-"essencial".
-
-**Dynamic pricing:** Preços que mudam em resposta a demanda, tempo, estoque ou
-concorrência. Divergência: Phillips aceita otimização míope (reagir ao estado
-atual); Simon/Fassnacht insistem em modelar reação competitiva e equilíbrio de
-longo prazo. Implicação de produto: dynamic pricing sem teto de frequência e
-regras de fairness gera backlash.
-
-**Penetration vs skimming:** Penetração entra baixo para ganhar share e subir
-depois; skimming entra alto e desce ao longo do ciclo de vida. Não há regra
-universal — depende de difusão, network effects, competição e margem de
-contribuição do early adopter.
+**Price as quality signal:** In low-information categories, high price signals
+quality. Lowering price may reduce conversion on premium products. No universal
+operational rule — depends on category and shopper profile.
 
 ---
 
-## D3 — Elasticidade e demanda
+## D2 — Pricing Structures and Models
 
-**Elasticidade-preço:** ε = %ΔQ / %ΔP. Elástico: |ε| > 1 (redução de preço
-aumenta receita). Inelástico: |ε| < 1 (aumento de preço aumenta receita).
-Unitário: |ε| = 1 (receita inalterada).
+**Cost-plus:** Cost + markup. A method, not a strategy. Ignores WTP and
+competition. Adequate only as a floor check, never as a primary method.
 
-**Elasticidade cruzada:** εᵢⱼ = %ΔQᵢ / %ΔPⱼ. Positiva = substitutos (preço
-de j sobe, demanda de i sobe). Negativa = complementares. Sinal diverge entre
-Phillips e Oxford/Simon — verificar convenção antes de implementar.
+**Value-based pricing:** Price based on customer-perceived value relative to
+the alternative. Phillips: impractical in pure form. Nagle/Müller: viable with
+segmentation discipline and value communication. Product consensus: it is the
+strategic north, not the direct operational method.
 
-**Elasticidade por canal:** E-commerce tipicamente mais elástico que loja
-física para o mesmo SKU (maior facilidade de comparação). Cobertura mais
-robusta em Phillips e Oxford.
+**Economy pricing [web]:** Permanent low-price positioning with a lean
+structure and no-frills offering, targeting maximum price-sensitive segments.
+Different from penetration (temporary) and cost-plus (method). Application:
+first-price private label, "essential" product lines.
 
-**Modelos de demanda para pricing:** Não há modelo universalmente superior.
-Coexistem regressão linear/log-log, fixed effects, árvores de decisão,
-clustering e Prophet. Desempenho depende do caso e da qualidade dos dados.
-Implicação de produto: o produto deve suportar diferentes modelos, não impor
-um único.
+**Dynamic pricing:** Prices that change in response to demand, time, inventory
+or competition. Divergence: Phillips accepts myopic optimization (react to
+current state); Simon/Fassnacht insist on modeling competitive reaction and
+long-run equilibrium. Product implication: dynamic pricing without frequency
+caps and fairness rules generates backlash.
 
-**Baseline contrafactual [web]:** Para medir lift promocional:
-```
-Lift% = (Vendas_período − Baseline) / Baseline × 100
-```
-Baseline = vendas esperadas sem promoção (via modelo de séries temporais).
-Antes/depois puro é metodologia fraca — gera inflação de lift.
-
----
-
-## D4 — Segmentação de preço
-
-**Price fences:** Mecanismos que separam segmentos com WTP diferente e impedem
-arbitragem. Exemplos: restrições temporais (antecipação), formato (tamanho de
-embalagem), canal (app vs loja), identificação (cartão fidelidade).
-
-**Versioning:** Oferecer versões do mesmo produto a preços diferentes para
-capturar diferentes faixas de WTP. Phillips: fronteira prática com group pricing
-é borrada. Oxford: versioning é estratégia separável.
-
-**Discriminação de preço 1º/2º/3º grau:** Inconsistência terminológica entre
-Phillips e Oxford/Simon. Substancialmente: 1º = preço individualizado; 2º =
-auto-seleção por quantidade/versão; 3º = segmentação por grupo identificável
-(estudante, sênior, região).
-
-**Segmentação por fidelidade:** A literatura não resolve se promoções e loyalty
-programs aumentam ou enfraquecem lealdade — evidência mista. Implicação de
-produto: loyalty pricing exige controle de canibalização entre clientes novos
-e recorrentes.
+**Penetration vs skimming:** Penetration enters low to gain share and raises
+prices later; skimming enters high and descends over the product lifecycle. No
+universal rule — depends on diffusion, network effects, competition and
+early-adopter contribution margin.
 
 ---
 
-## D5 — Competitividade e inteligência de mercado
+## D3 — Elasticity and Demand
 
-**Índice de Competitividade (IC) [web]:**
+**Price elasticity:** ε = %ΔQ / %ΔP. Elastic: |ε| > 1 (price reduction
+increases revenue). Inelastic: |ε| < 1 (price increase raises revenue).
+Unitary: |ε| = 1 (revenue unchanged).
+
+**Cross elasticity:** εᵢⱼ = %ΔQᵢ / %ΔPⱼ. Positive = substitutes (price of j
+rises, demand for i rises). Negative = complements. Sign convention differs
+between Phillips and Oxford/Simon — verify before implementing.
+
+**Elasticity by channel:** E-commerce is typically more elastic than physical
+store for the same SKU (easier price comparison). More robust coverage in
+Phillips and Oxford.
+
+**Demand models for pricing:** No universally superior model. Linear/log-log
+regression, fixed effects, decision trees, clustering and Prophet coexist.
+Performance depends on the case and data quality. Product implication: the
+product should support different models, not impose a single one.
+
+**Counterfactual baseline [web]:** To measure promotional lift:
 ```
-IC_item = (Preço próprio / Preço referência competitivo) × 100
-IC_médio = Σ(peso_i × IC_i) / Σ(peso_i)   [ponderado por volume]
+Lift% = (Period_Sales − Baseline) / Baseline × 100
 ```
-Benchmarks operacionais: KVIs → IC entre 97–100; background/long tail → IC entre
-103–110. Denominador varia: menor concorrente, média, mediana, concorrente de
-referência — escolha define o que o IC mede.
-
-**KVIs (Known Value Items):** Produtos que os shoppers conhecem o preço e usam
-para avaliar a imagem de preço da loja. Critérios de identificação:
-1. Filtro ABC (maior faturamento)
-2. Penetração de item (% de cestas com o item)
-3. Elasticidade (itens mais sensíveis a preço)
-4. Posição competitiva (itens comparados ativamente)
-5. Clusterização por praça/perfil de loja
-
-**Price wars:** Consenso sobre o dano — guerra de preços destrói margem de
-toda a indústria. Saída: Nagle/Müller prioriza comunicação estratégica e
-dissuasão; Phillips prioriza pequenos ajustes e mudança de percepção competitiva.
-
-**Seller 1P vs 3P em marketplaces [web]:**
-- 1P: marketplace compra e revende; controla o preço final
-- 3P: seller lista e define preço; paga take rate sobre a venda
-Implicação de produto: em plataformas com dados de marketplace, distinção 1P/3P
-afeta como o preço do concorrente deve ser interpretado.
-
-**Infrator de preço (MAP violator) [web]:** Seller que anuncia ou pratica preço
-abaixo do MAP ou MSRP floor contratual. Protocolo de enforcement: aviso →
-suspensão de fornecimento/verba → rescisão.
-
-**Seller 1P vs 3P; Infrator de preço:** Não localizados como conceitos canônicos
-em livros — definição operacional de mercado.
+Baseline = expected sales without promotion (via time-series model). Simple
+before/after is weak methodology — inflates measured lift.
 
 ---
 
-## D6 — Estrutura de custos e margens
+## D4 — Price Segmentation
 
-**Hierarquia de custos para pricing:**
-- Custo variável: floor de curtíssimo prazo (abaixo disso, melhor não vender)
-- Custo fixo + variável (break-even): floor de longo prazo
-- Custo de oportunidade: custo real de vender a preço baixo quando poderia vender
-  mais caro
+**Price fences:** Mechanisms that separate segments with different WTP and
+prevent arbitrage. Examples: time restrictions (advance purchase), format
+(package size), channel (app vs store), identification (loyalty card).
 
-**Custo semi-fixo (step cost) [web]:** Custo que "salta" quando volume excede
-capacidade do intervalo. Fórmula de break-even por faixa:
+**Versioning:** Offering versions of the same product at different prices to
+capture different WTP tiers. Phillips: practical boundary with group pricing is
+blurred. Oxford: versioning is a separately definable strategy.
+
+**1st/2nd/3rd degree price discrimination:** Terminological inconsistency
+between Phillips and Oxford/Simon. Substantively: 1st = individualized price;
+2nd = self-selection by quantity/version; 3rd = segmentation by identifiable
+group (student, senior, region).
+
+**Loyalty segmentation:** Literature does not resolve whether promotions and
+loyalty programs increase or weaken loyalty — mixed evidence. Product
+implication: loyalty pricing requires cannibalization control between new and
+returning customers.
+
+---
+
+## D5 — Competitive Intelligence and Market Positioning
+
+**Competitive Index (CI) [web]:**
 ```
-Break-even_faixa = Custo_fixo_da_faixa / Margem_de_contribuição_unitária
+CI_item   = (Own price / Competitive reference price) × 100
+CI_average = Σ(weight_i × CI_i) / Σ(weight_i)   [volume-weighted]
 ```
-Implicação: não tratar como linear em simulação de preço — superestima margem
-perto do limite da faixa.
+Operational benchmarks: KVIs → CI between 97–100; background/long tail → CI
+between 103–110. Denominator varies: lowest competitor, mean, median, reference
+competitor — choice defines what the CI measures.
 
-**Margem bruta vs margem de contribuição:** Margem bruta = (Receita − CMV) /
-Receita. Contribuição marginal = (Preço − Custo variável unitário). Para decisão
-de pricing, contribuição marginal é mais relevante. Para benchmarking e
-comunicação, margem bruta é o padrão.
+**KVIs (Known Value Items):** Products whose price shoppers know and use to
+evaluate the store's price image. Identification criteria:
+1. ABC filter (highest revenue items)
+2. Item penetration (% of baskets containing the item)
+3. Elasticity (most price-sensitive items)
+4. Competitive position (items actively compared by shoppers)
+5. Clustering by trade area/store profile
 
-**Trade-off volume vs margem:** Phillips/Oxford formalizam como fronteira de
-contribuição/lucro. Varley e Simon enfatizam giro + margem como leitura gerencial.
-Não há contradição — são enquadramentos diferentes para contextos diferentes.
+**Price wars:** Consensus on the damage — price wars destroy the entire
+industry's margin. Exit: Nagle/Müller prioritizes strategic communication and
+deterrence; Phillips prioritizes small adjustments and competitive perception
+shifts.
+
+**Seller 1P vs 3P in marketplaces [web]:**
+- 1P: marketplace buys and resells; controls the final price
+- 3P: seller lists and sets price; pays take rate on the sale
+Product implication: in platforms with marketplace data, 1P/3P distinction
+affects how competitor pricing should be interpreted.
+
+**Price violator (MAP violator) [web]:** Seller who advertises or sells below
+MAP, MSRP floor, or other contractual/commercial price floor. Enforcement
+protocol: warning → supply/trade fund suspension → contract termination.
+
+---
+
+## D6 — Cost Structure and Margins
+
+**Cost hierarchy for pricing:**
+- Variable cost: very short-run floor (below this, better not to sell)
+- Fixed + variable cost (break-even): long-run floor
+- Opportunity cost: real cost of selling at a low price when you could sell
+  higher
+
+**Step cost (semi-variable cost) [web]:** Cost that "jumps" when volume
+exceeds the capacity threshold of an interval. Break-even formula per tier:
+```
+Break-even_tier = Fixed_cost_of_tier / Unit_contribution_margin
+```
+Implication: do not treat as linear in price simulation — overestimates margin
+near tier boundary.
+
+**Gross margin vs contribution margin:** Gross margin = (Revenue − COGS) /
+Revenue. Contribution margin = (Price − Unit variable cost). For pricing
+decisions, contribution margin is more relevant. For benchmarking and
+communication, gross margin is the standard.
+
+**Volume vs margin trade-off:** Phillips/Oxford formalize as
+contribution/profit frontier. Varley and Simon emphasize turnover + margin as
+managerial reading. No contradiction — different framings for different
+contexts.
 
 **GMROI [web]:**
 ```
-GMROI = Lucro bruto / Estoque médio a custo
-       = Margem bruta% × Giro de estoque
+GMROI = Gross profit / Average inventory at cost
+       = Gross margin% × Inventory turnover
 ```
-Benchmarks: supermercados 3,5–4,5; moda 2,0–2,5; eletro 1,8–2,2.
-Referência geral: > 1 = retorno bruto positivo; ~2 = bom patamar geral.
+Benchmarks: supermarkets 3.5–4.5; fashion 2.0–2.5; electronics 1.8–2.2.
+General reference: > 1 = positive gross return; ~2 = good general threshold.
 
 ---
 
-## D7 — Promoção e pricing promocional
+## D7 — Promotions and Promotional Pricing
 
-**Tipos de mecânica promocional:** Desconto direto (% off, R$ off), BOGO,
-bundle, cashback, cupom, TPR (temporary price reduction), feature+display.
-Cada mecânica tem perfil distinto de resposta de demanda.
+**Promotional mechanics types:** Direct discount (% off, $ off), BOGO, bundle,
+cashback, coupon, TPR (temporary price reduction), feature+display. Each
+mechanic has a distinct demand response profile.
 
-**ROI promocional [web]:** Framework Nielsen/NIQ:
+**Promotional ROI [web]:** Nielsen/NIQ framework:
 ```
 Incremental Sales = Total Sales − Baseline
 Trade Return      = Incremental Sales − Incremental Cost
 Trade Efficiency  = Trade Return / Dollar Invested
 ```
-Extensão com halo/canibalização (derivação operacional, não canônica):
+Extension with halo/cannibalization (operational derivation, not canonical):
 ```
-ROI_líquido = (Margem_incremental + Halo_líquido − Canibalização
-               − Verba − Execução) / Investimento_total
+Net_ROI = (Incremental_margin + Net_halo − Cannibalization
+           − Trade_fund − Execution) / Total_investment
 ```
-McKinsey: a prática normalmente para antes de quantificar halo completo.
+McKinsey: practice typically stops before fully quantifying halo.
 
-**Halo e Horn:** Halo = percepção positiva que se espalha ao sortimento adjacente.
-Horn = percepção negativa. Halo líquido = Halo bruto − Canibalização. Proffer
-(BR) é o único player que documenta modelagem de canibalismo explicitamente.
+**Halo and Horn:** Halo = positive perception spreading to adjacent assortment.
+Horn = negative perception contaminating the category. Net halo = Gross halo −
+Cannibalization.
 
-**Promoção crônica:** Reduz preço de referência do consumidor ao longo do tempo.
-Frequência elevada enfraquece o efeito de cada promoção individual. Divergência:
-Oxford registra achados mistos; Simon/Fassnacht são mais cautelosos contra
-frequência elevada.
+**Chronic promotion:** Reduces consumer price reference over time. High
+frequency weakens the effect of each individual promotion. Divergence: Oxford
+records mixed findings; Simon/Fassnacht are more cautious against high frequency.
 
-**EDLP vs High-Low:** EDLP = preço baixo consistente sem promoções frequentes.
-High-Low = preço regular alto com promoções profundas e frequentes. Confessions:
-não há recomendação universal — depende do contexto competitivo, categoria e
-perfil do consumidor.
+**EDLP vs High-Low:** EDLP = consistently low price without frequent
+promotions. High-Low = high regular price with frequent deep promotions. No
+universal recommendation — depends on competitive context, category and
+consumer profile.
 
 ---
 
-## D8 — Categorias e portfólio de produtos
+## D8 — Categories and Product Portfolio
 
-**Papel de categoria:**
-| Papel | Descrição |
+**Category role:**
+| Role | Description |
 |---|---|
-| Destino | Shopper vai à loja por esta categoria |
-| Rotina | Comprado frequentemente; base do tráfego regular |
-| Ocasional/Sazonal | Comprado em momentos específicos |
-| Conveniência | Comprado por proximidade; baixa comparação de preço |
+| Destination | Shopper goes to the store primarily for this category |
+| Routine | Purchased frequently; base of regular traffic |
+| Occasional/Seasonal | Purchased at specific moments |
+| Convenience | Purchased for proximity; low price comparison |
 
-**Sensibilidade de produto:**
-- Supersensível (KVI): shopper conhece o preço e compara ativamente
-- Sensível: moderada comparação
-- Insensível: decisão por conveniência ou hábito
+**Product sensitivity:**
+- Super-sensitive (KVI): shopper knows the price and actively compares
+- Sensitive: moderate comparison
+- Insensitive: decision by convenience or habit
 
-**Curva ABC:** A = ~20% dos SKUs = ~80% do faturamento. Aplicação: políticas de
-preço diferenciadas por tier — manual para A, regras automáticas para B e C.
+**ABC curve:** A = ~20% of SKUs = ~80% of revenue. Application: differentiated
+pricing policies by tier — manual for A, automated rules for B and C.
 
-**Long tail pricing [web]:** Framework BCG para SKUs de baixa rotação:
-1. Transparência de custo (incluindo custo de complexidade do SKU)
-2. Revisão de contribuições insuficientes
-3. Regras automáticas: MAX(PMZ/margem mínima, concorrente_ref × prêmio)
+**Long tail pricing [web]:** BCG framework for low-turnover SKUs:
+1. Cost transparency (including SKU complexity cost)
+2. Review of insufficient contributions
+3. Automated rules: MAX(floor price/min margin, reference_competitor × premium)
 
-**Canibalização:** Promoção de um item reduz vendas de substitutos próximos.
-Taxa de canibalização = Vendas perdidas nos substitutos / Vendas do item
-promocional. Medir via elasticidade cruzada e análise de cesta.
-
----
-
-## D9 — Canais e omnichannel
-
-**Conflito de canal:** Quando canal direto compete com parceiros de distribuição.
-Preço no canal direto muito agressivo destrói canal indireto. Preço muito alto
-no canal direto perde razão de ser.
-
-**Paridade vs diferenciação por canal:** Varley: consistência entre canais é
-sustentável no longo prazo. Simon/Fassnacht: diferenciação por canal é
-economicamente justificável mas gera fairness risk. Phillips: diferenciação
-justificada por custo e WTP diferente por canal. Não há regra universal.
-
-**Pricing app vs web vs loja [web]:** App tipicamente com desconto adicional
-para incentivar adoção. Web = preço digital padrão. Loja física = preço regular
-com possível exclusividade de produto/serviço. Risco: fairness risk se o
-consumidor descobrir diferença sem justificativa comunicada.
-
-**Banner pricing [web]:** Preço diferenciado por bandeira dentro do mesmo grupo
-varejista multibandeira, refletindo posicionamento distinto de cada formato.
-Exemplos BR: GPA (Pão de Açúcar vs Extra), Carrefour (Hiper vs Bairro vs Express).
-Conceito operacional estável; sem framework teórico formal equivalente a zone
-pricing na literatura canônica.
+**Cannibalization:** Promoting one item reduces sales of close substitutes.
+Cannibalization rate = Lost sales in substitutes / Promoted item sales.
+Measure via cross-elasticity and basket analysis.
 
 ---
 
-## D10 — Regras, parametrização e governança
+## D9 — Channels and Omnichannel
 
-**Hierarquia de regras:** A ordem de precedência importa — regra de KVI
-sobrescreve regra de categoria, que sobrescreve regra de departamento. Sem
-hierarquia explícita, conflitos geram resultados imprevisíveis.
+**Channel conflict:** When the direct channel competes with distribution
+partners. Too-aggressive direct channel pricing destroys the indirect channel.
+Too-high direct channel pricing loses its reason to exist.
 
-**Restrições obrigatórias de pricing:** Floor absoluto (PMZ ou custo + margem
-mínima), ceiling de fairness (limite de aumento por período), regras de
-arredondamento psicológico, e regras de paridade entre canais quando aplicável.
+**Price parity vs channel differentiation:** Varley: consistency across channels
+is sustainable long-term. Simon/Fassnacht: channel differentiation is
+economically justifiable but generates fairness risk. Phillips: differentiation
+justified by different costs and WTP per channel. No universal rule.
 
-**Workflow de aprovação:** Taxa de aprovação [web]:
+**App vs web vs store pricing [web]:** App typically with additional discount to
+incentivize adoption. Web = standard digital price. Physical store = regular
+price with possible product/service exclusivity. Risk: fairness risk if the
+consumer discovers price differences without communicated justification.
+
+**Banner pricing [web]:** Differentiated pricing by banner/format within the
+same multi-banner retail group, reflecting distinct positioning of each format.
+Operationally stable concept; no formal theoretical framework equivalent to zone
+pricing in canonical literature.
+
+---
+
+## D10 — Rules, Parametrization and Governance
+
+**Rule hierarchy:** Precedence order matters — KVI rule overrides category
+rule, which overrides department rule. Without explicit hierarchy, conflicts
+produce unpredictable results.
+
+**Mandatory pricing constraints:** Absolute floor (break-even price or cost +
+minimum margin), fairness ceiling (maximum increase per period), psychological
+rounding rules, and channel parity rules where applicable.
+
+**Approval workflow:** Approval rate [web]:
 ```
-Approval Rate = Preços aprovados / Preços propostos × 100
+Approval Rate = Approved prices / Proposed prices × 100
 ```
-Benchmark saudável > 85%. Taxa baixa indica algoritmo mal calibrado ou alçadas
-excessivamente restritivas. KPI fraco isoladamente — segmentar por tipo de
-exceção, faixa de margem e categoria.
+Healthy benchmark > 85%. Low rate indicates poorly calibrated algorithm or
+overly restrictive approval thresholds. Weak KPI in isolation — segment by
+exception type, margin range and category.
 
 **Price realization [web]:**
 ```
-List Realization = Preço realizado (invoice/pocket) / Preço de lista × 100
+List Realization = Realized price (invoice/pocket) / List price × 100
 ```
-Simon-Kucher 2025: média global de 43% de price realization cross-industry.
-Varejo B2B/atacarejo: faixa típica 85–92%. Crítico: fixar qual preço realizado
-entra no numerador antes de calcular.
+Simon-Kucher 2025: global average of 43% price realization cross-industry.
+Retail B2B/wholesale: typical range 85–92%. Critical: fix which realized price
+enters the numerator before calculating.
 
 ---
 
-## D11 — Pricing em varejo físico
+## D11 — Pricing in Physical Retail
 
-**Store-level pricing:** Preço por loja ou cluster é o padrão em grocery
-enterprise. Tensão entre pricing local (captura variação competitiva e de
-demanda) e centralizado (consistência e eficiência operacional). Não há regra
-universal — depende do número de lojas, heterogeneidade de praças e capacidade
-analítica.
+**Store-level pricing:** Price by store or cluster is the standard in enterprise
+grocery. Tension between local pricing (captures competitive and demand
+variation) and centralized pricing (consistency and operational efficiency).
+No universal rule — depends on number of stores, trade area heterogeneity and
+analytical capacity.
 
-**Zone pricing:** Agrupamento de lojas por perfil competitivo e demográfico para
-precificar em grupo em vez de individualmente. Reduz complexidade sem perder
-toda a granularidade local.
+**Zone pricing:** Grouping stores by competitive and demographic profile to
+price as a group rather than individually. Reduces complexity without losing
+all local granularity.
 
-**Coleta de preço em loja:** Frequência de atualização em loja física limitada
-por custo operacional de troca de etiqueta. ESL (etiqueta eletrônica) viabiliza
-atualização diária. Etiqueta papel: 1–2× por semana tipicamente.
+**In-store price collection:** Update frequency in physical store limited by
+operational cost of label replacement. ESL (electronic shelf label) enables
+daily updates. Paper label: typically 1–2× per week.
 
-**Catchment area e demographics:** O perfil socioeconômico do entorno afeta
-WTP e sensibilidade a preço na loja. Pricing por zona deve incorporar dados
-demográficos locais, não apenas dados competitivos.
-
----
-
-## D12 — Pricing em e-commerce e digital
-
-**Repricing automatizado:** Ciclo: monitorar → otimizar → executar → medir.
-A maioria dos repricers de mercado faz monitorar + executar por regra; otimizar
-por elasticidade real é raro.
-
-**Personalização de preço digital:** Phillips: market-of-one pricing não tende
-a virar padrão universal — risco de fairness e backlash. Price Management: na
-prática, o mercado observou mais descontos individualizados do que preços
-plenamente individualizados.
-
-**Buy box em marketplaces:** Disputado por preço, fulfillment e métricas de
-seller. Vencer o buy box com preço abaixo do piso de margem destrói valor.
-
-**Search intent pricing [web]:** Prática de modular preço ou rankeamento
-conforme intenção detectada na busca (informacional vs transacional). Sem
-framework canônico acadêmico — é prática de ferramentas de e-commerce/AI search.
-
-**Frete como componente do preço total:** Partitioned pricing (frete separado)
-pode melhorar percepção de valor do produto. Free shipping pode destruir lucro
-mesmo quando parece atraente comercialmente. Não há regra universal.
+**Catchment area and demographics:** The socioeconomic profile of the trade
+area affects local WTP and price sensitivity. Zone pricing should incorporate
+local demographic data, not just competitive data.
 
 ---
 
-## D13 — Estratégia de pricing
+## D12 — E-commerce and Digital Pricing
 
-**Price positioning:** A decisão de onde se posicionar no espectro
-premium/mid/value é estratégica e deve preceder decisões táticas de preço.
-Mudar posicionamento de preço é custoso e lento — requer comunicação consistente
-ao longo do tempo.
+**Automated repricing:** Cycle: monitor → optimize → execute → measure. Most
+market repricers do monitor + rule-based execution; optimization by real
+elasticity is rare.
 
-**Pricing em lançamento:** Frameworks normativos: skimming (entra alto, desce)
-ou penetração (entra baixo, sobe). Prática observada: muitas empresas seguem
-o nível competitivo no lançamento sem estratégia explícita. Implicação de
-produto: o sistema deve suportar ambas as estratégias, não impor uma.
+**Digital price personalization:** Phillips: market-of-one pricing unlikely to
+become universal standard — fairness and backlash risk. Price Management: in
+practice, market observed more individualized discounts than fully individualized
+prices.
 
-**Pricing em crise/recessão:** Nagle/Müller: cautela forte contra price cuts
-para ganhar share. Confessions: em alguns casos, crise justifica manter ou
-subir preços se o valor entregue ao segmento-alvo continua alto.
+**Buy box in marketplaces:** Contested by price, fulfillment and seller metrics.
+Winning the buy box below margin floor destroys value.
 
-**Comunicação de mudança de preço:** Price Management: transparência e
-advertising. Nagle/Müller: disciplina de política e hierarquia de give-get.
-Consenso: comunicação importa — como e por que o preço mudou afeta percepção
-de fairness tanto quanto a mudança em si.
+**Search intent pricing [web]:** Practice of modulating price or ranking based
+on detected search intent (informational vs transactional). No canonical
+academic framework — it is an e-commerce/AI search tools practice.
 
----
-
-## D14 — Comportamento do consumidor e pricing
-
-**Vieses cognitivos relevantes:** Left-digit effect (9-endings), anchoring
-(preço exibido afeta percepção do preço real), decoy effect (terceira opção
-manipula escolha entre as duas), framing (desconto vs preço original afeta
-percepção de valor).
-
-**Sensibilidade por perfil:** Há evidência de relação entre demographics e
-search behavior, mas não há framework unificado de demographic price sensitivity
-na literatura canônica.
-
-**Urgência e escassez:** Urgência (tempo limitado) aumenta WTP em travel/
-services — cobertura mais robusta. Escassez percebida (quantidade limitada)
-aparece como luxury pricing e sold-out situations — cobertura indireta.
-
-**Lealdade e premium:** Evidência mista sobre se promoções aumentam ou
-enfraquecem lealdade. Em trade promotions, brand loyalty e retailer loyalty
-podem empurrar comportamentos em sentidos opostos.
+**Shipping as component of total price:** Partitioned pricing (separate
+shipping) can improve product value perception. Free shipping can destroy
+profit even when commercially attractive. No universal rule.
 
 ---
 
-## D15 — Métricas e mensuração de pricing
+## D13 — Pricing Strategy
 
-**KPIs canônicos de pricing:**
+**Price positioning:** The decision of where to position on the premium/mid/
+value spectrum is strategic and must precede tactical pricing decisions.
+Changing price positioning is costly and slow — requires consistent
+communication over time.
 
-| KPI | Fórmula | Uso |
+**Launch pricing:** Normative frameworks: skimming (enter high, descend) or
+penetration (enter low, ascend). Observed practice: many companies simply match
+the competitive level at launch without an explicit strategy. Product implication:
+the system must support both strategies, not impose one.
+
+**Pricing in crisis/recession:** Nagle/Müller: strong caution against price
+cuts to gain share. Confessions: in some cases, crisis justifies maintaining or
+raising prices if value delivered to the target segment remains high.
+
+**Communicating price changes:** Price Management: transparency and advertising.
+Nagle/Müller: policy discipline and give-get hierarchy. Consensus: communication
+matters — how and why the price changed affects fairness perception as much as
+the change itself.
+
+---
+
+## D14 — Consumer Behavior and Pricing
+
+**Relevant cognitive biases:** Left-digit effect (9-endings), anchoring (displayed
+price affects perception of real price), decoy effect (third option manipulates
+choice between two), framing (discount vs original price affects value perception).
+
+**Sensitivity by profile:** Evidence of relationship between demographics and
+search behavior, but no unified demographic price sensitivity framework in
+canonical literature.
+
+**Urgency and scarcity:** Urgency (time-limited) raises WTP in travel/services —
+more robust coverage. Perceived scarcity (limited quantity) appears as luxury
+pricing and sold-out situations — indirect coverage.
+
+**Loyalty and premium:** Mixed evidence on whether promotions increase or weaken
+loyalty. In trade promotions, brand loyalty and retailer loyalty can push
+behaviors in opposite directions.
+
+---
+
+## D15 — Pricing Metrics and Measurement
+
+**Canonical pricing KPIs:**
+
+| KPI | Formula | Use |
 |---|---|---|
-| Margem bruta | Lucro bruto / Receita líquida | Benchmarking e DRE |
-| Contribuição marginal | (Preço − CVu) × Q | Decisão de pricing por SKU |
-| GMROI | Lucro bruto / Estoque médio a custo | Eficiência de estoque |
-| IC (Índice de Competitividade) | Preço próprio / Preço ref × 100 | Posição competitiva |
-| Price realization | Preço realizado / Preço lista × 100 | Governança de pricing |
-| Sell-through | Vendas / Recebido × 100 | Gestão de estoque/markdown |
-| Lift promocional | (Vendas − Baseline) / Baseline × 100 | Eficácia de promoção |
-| RPU (Revenue per unit) [web] | Receita total / Unidades vendidas | Monitoramento de mix shift |
+| Gross margin | Gross profit / Net revenue | Benchmarking and P&L |
+| Contribution margin | (Price − VCu) × Q | SKU-level pricing decision |
+| GMROI | Gross profit / Avg inventory at cost | Inventory efficiency |
+| CI (Competitive Index) | Own price / Ref price × 100 | Competitive position |
+| Price realization | Realized price / List price × 100 | Pricing governance |
+| Sell-through | Sales / Received × 100 | Inventory/markdown management |
+| Promotional lift | (Sales − Baseline) / Baseline × 100 | Promotion effectiveness |
+| RPU (Revenue per unit) [web] | Total revenue / Units sold | Mix shift monitoring |
 
-**Cobertura de monitoramento competitivo [web]:**
+**Competitive monitoring coverage [web]:**
 ```
-SKU coverage       = SKUs monitorados / SKUs-alvo × 100
-Match rate         = SKUs com match válido / SKUs-alvo × 100
-Freshness coverage = Observações dentro do SLA / Esperadas × 100
+SKU coverage   = Monitored SKUs / Target SKUs × 100
+Match rate     = Valid-match SKUs / Target SKUs × 100
+Freshness      = Observations within SLA / Expected × 100
 ```
-Benchmark KVI: match coverage > 80%. Long tail: > 40%.
-Distinção crítica: exact match (EAN idêntico) ≠ equivalent match (atributos).
+KVI benchmark: match coverage > 80%. Long tail: > 40%.
+Critical distinction: exact match (identical EAN) ≠ equivalent match (similar
+attributes).
 
-**Erosão de margem por promoção crônica:** Oxford registra achados mistos.
-Price Management e Retail Product Management: posição gerencialmente crítica
-à promoção frequente. Implicação de produto: o sistema deve medir, não apenas
-reportar.
+**Margin erosion from chronic promotion:** Oxford records mixed findings.
+Price Management and Retail Product Management: managerially critical position
+on frequent promotions. Product implication: the system must measure, not just
+report.
 
 ---
 
-## D16 — Tecnologia e ferramentas de pricing
+## D16 — Pricing Technology and Tools
 
-**Arquitetura de pricing engine [web]:** REST + JSON como padrão dominante.
-Latência documentada: Zilliant < 100ms (SLA 99,99%); Pricefx REST API
-JSON-based. Casos de uso: price check (síncrono), price push (assíncrono),
-batch calculation (periódico).
+**Pricing engine architecture [web]:** REST + JSON as dominant standard.
+Documented latency: Zilliant < 100ms (SLA 99.99%); Pricefx REST JSON-based
+API. Use cases: price check (synchronous), price push (asynchronous), batch
+calculation (periodic).
 
-**Product matching [web]:** Critérios em ordem de confiabilidade:
-1. Hard match: EAN/GTIN/UPC idêntico
-2. Soft match: marca + modelo + atributos (NLP/ML)
-3. Image match: similaridade visual (CNN)
-4. Revisão humana: baixa confiança ou ausência de código
+**Product matching [web]:** Criteria in order of reliability:
+1. Hard match: identical EAN/GTIN/UPC
+2. Soft match: brand + model + attributes (NLP/ML)
+3. Image match: visual similarity (CNN)
+4. Human review: low confidence or missing code
 
-Exact match e equivalent match não devem alimentar o mesmo KPI sem marcação
-de confiança por nível.
+Exact match and equivalent match must not feed the same KPI without confidence
+level tagging.
 
-**Qualidade de dado:** "Garbage in, garbage out" é axioma de pricing. Dados
-de venda sem tratamento de estornos, cancelamentos e devoluções corrompem
-qualquer modelo de elasticidade.
+**Data quality:** "Garbage in, garbage out" is a pricing axiom. Sales data
+without treatment of reversals, cancellations and returns corrupts any elasticity
+model.
 
-**Tensão tecnologia vs estratégia:** Oxford e Nagle/Müller: tecnologia sem
-estratégia/processo é erro. A base reconhece que software avançado bem integrado
-amplia o possível — mas maturidade analítica e organizacional precisa acompanhar.
-
----
-
-## D17 — Pricing B2B
-
-**Diferenças estruturais B2B vs B2C:**
-- B2B: preços negociados, contratos, volume discounts, cliente estratégico
-- B2C: preços publicados, transações individuais, volume por segmento
-
-**Price waterfall B2B:** List price → Invoice price → Pocket price → Pocket
-margin. Cada "degrau" é um desconto ou concessão. Price realization mede quanto
-do list price chega ao pocket price.
-
-**Buyer power:** Compradores grandes têm poder de negociação que força concessões.
-Nagle: defesa estratégica e políticas proativas. Price Management: mensuração
-objetiva via scoring model. Não é contradição — são abordagens para momentos
-diferentes.
-
-**Volume discounts:** Úteis como mecanismo de auto-seleção (segmentação por
-volume). Oxford alerta contra descontos por volume sem garantias verificáveis de
-compra — criam obrigação sem compromisso do comprador.
+**Technology vs strategy tension:** Oxford and Nagle/Müller: technology without
+strategy/process is a mistake. The base recognizes that well-integrated advanced
+software expands the possible — but analytical and organizational maturity must
+keep pace.
 
 ---
 
-## D18 — Ética, regulação e aspectos legais
+## D17 — B2B Pricing
 
-**Cartel de preço:** Coordenação de preços entre concorrentes é ilegal em
-praticamente todas as jurisdições. Risco real em plataformas que monitoram
-concorrência em tempo real — algoritmos que reagem em cadeia podem ser
-interpretados como coordenação tácita.
+**Structural differences B2B vs B2C:**
+- B2B: negotiated prices, contracts, volume discounts, strategic customer
+- B2C: published prices, individual transactions, volume by segment
 
-**Discriminação de preço:** Legalmente contingente — varia por jurisdição e
-setor. Robinson-Patman Act (EUA) proíbe discriminação de preço entre compradores
-que competem entre si. No Brasil, regulação via CADE.
+**B2B price waterfall:** List price → Invoice price → Pocket price → Pocket
+margin. Each "step" is a discount or concession. Price realization measures how
+much of the list price reaches the pocket price.
 
-**Preço predatório (dumping):** Preço abaixo do custo com intenção de eliminar
-concorrentes. Não se confunde com penetration pricing legítimo.
+**Buyer power:** Large buyers have negotiating power that forces concessions.
+Nagle: strategic defense and proactive policies. Price Management: objective
+measurement via scoring model. Not a contradiction — approaches for different
+moments.
 
-**Transparência ao consumidor:** Regulação brasileira (CDC) exige clareza na
-exibição de preços. Pricing digital precisa exibir preço final incluindo frete
-antes da finalização.
-
-**Preço abusivo:** Exploração de posição dominante para praticar preços
-excessivos. Definição jurídica não é universal — regulação via CADE no Brasil.
+**Volume discounts:** Useful as self-selection mechanism (segmentation by
+volume). Oxford warns against volume discounts without verifiable purchase
+commitments — creates obligation without buyer commitment.
 
 ---
 
-## D19 — Especificidades do varejo brasileiro
+## D18 — Ethics, Regulation and Legal Aspects
 
-**PMZ (Preço Margem Zero):**
-```
-PMZ = CL / (1 − Σ_impostos_na_venda)
-```
-Onde CL = Custo Líquido (custo bruto menos impostos creditáveis).
-Floor absoluto de precificação no varejo brasileiro. Calculado por média
-ponderada de estoque: PMZ_novo = (PMZ₁×E₁ + PMZ₂×E₂) / (E₁+E₂).
+**Price fixing (cartel):** Coordination of prices between competitors is illegal
+in virtually all jurisdictions. Real risk in platforms that monitor competition
+in real time — algorithms reacting in sequence can be interpreted as tacit
+coordination.
 
-**Estrutura tributária na formação de custo:**
-```
-Custo bruto (CB) = Preço de compra × (1 + IPI%)
-Custo líquido (CL) = CB − impostos creditáveis (ICMS, PIS, COFINS conforme regime)
-```
-Cenários: com ST + PIS/COFINS polifásico; com ST + monofásico; sem ST.
-Detalhe por cenário no arquivo `pricing_brazil.md`.
+**Price discrimination:** Legally contingent — varies by jurisdiction and sector.
+Robinson-Patman Act (USA) prohibits price discrimination between competing
+buyers. Brazil: regulation via CADE.
 
-**Margem líquida (cash margin):**
+**Predatory pricing (dumping):** Pricing below cost with intent to eliminate
+competitors. Not to be confused with legitimate penetration pricing.
+
+**Consumer transparency:** Regulation requires price clarity. Digital pricing
+must display the final price including shipping before checkout.
+
+**Excessive pricing (price gouging):** Exploitation of dominant position to
+charge excessive prices. Not universally defined — regulation via CADE in Brazil.
+
+---
+
+## D19 — Brazilian Retail Specifics
+
+> Full detail in `pricing_brazil.md`. Key formulas summarized here.
+
+**PMZ (Zero-Margin Price / Break-even Price):**
 ```
-MF = VL − CL   (Margem Financeira em R$)
-Mg% = MF / VL = 1 − (CL / VL)
-PVB = PMZ / (1 − Mg%)   [formação de preço a partir da margem objetiva]
+PMZ = Net_cost / (1 − Σ_taxes_on_sale)
+```
+Absolute pricing floor in Brazilian retail. Calculated as weighted average
+by inventory: PMZ_new = (PMZ₁×I₁ + PMZ₂×I₂) / (I₁+I₂).
+
+**Net cost (CL) formation:**
+```
+Gross cost (CB) = Purchase price × (1 + IPI%)
+Net cost (CL)   = CB − creditable taxes (ICMS, PIS, COFINS per tax regime)
+```
+
+**Net margin (cash margin):**
+```
+FM  = NR − NС   (Financial Margin in R$)
+Mg% = FM / NR = 1 − (NC / NR)
+GSP = PMZ / (1 − Mg%)   [price formation from target margin]
 ```
 
 **Sell-through:**
 ```
-Sell-through = (Vendido / Recebido) × 100
+Sell-through = (Sold / Received) × 100
 ```
-Benchmarks operacionais BR: 60–80% bom; ≥80% ideal; sazonais: zerar o estoque.
+Brazilian benchmarks: 60–80% good; ≥80% ideal; seasonals: aim to zero out.
 
-**Papel de categoria no varejo BR:** Destino / Rotina / Ocasional / Conveniência.
-Ver D8.
-
-**KVIs no varejo BR:** Filtro ABC → penetração → elasticidade → posição
-competitiva → clusterização por praça.
-
-**EDLP vs High-Low no varejo BR:** Não há recomendação universal — depende do
-posicionamento do varejista, do perfil do shopper e da dinâmica competitiva local.
-
-**MVA ajustado (ICMS-ST) [web]:**
+**Adjusted MVA (ICMS-ST) [official source: CONFAZ]:**
 ```
-MVA_ajustado = [(1 + MVA_ST_original) × (1 − ALQ_inter) / (1 − ALQ_intra)] − 1
+MVA_adjusted = [(1 + MVA_ST_original) × (1 − ALQ_inter) / (1 − ALQ_intra)] − 1
 ```
-Se ALQ_intra < ALQ_inter: usar MVA original sem ajuste. Fonte: CONFAZ.
+Rule: if ALQ_intra < ALQ_inter, use original MVA without adjustment.
 
-**Benchmarks de margem bruta por segmento BR [web]:**
-| Segmento | Faixa observada | Fonte |
+**Gross margin benchmarks by segment — Brazil [web]:**
+| Segment | Observed range | Source |
 |---|---|---|
-| Moda | 50–65% | Renner 2025; IEMI/SBVC |
-| Farmácias | 30–38% | Nissei 2025; ABRAFARMA |
-| Eletroeletrônicos | 15–22% | Magalu 3T25 |
-| Material de construção | 25–32% | Quero-Quero 2025 |
-| Supermercados | 20–28% | ABRAS 2025 |
+| Fashion/Apparel | 50–65% | Renner 2025; IEMI/SBVC |
+| Pharmacies | 30–38% | Nissei 2025; ABRAFARMA |
+| Consumer electronics | 15–22% | Magalu 3Q25 |
+| Home improvement | 25–32% | Quero-Quero 2025 |
+| Supermarkets | 20–28% | ABRAS 2025 |
 
-Atenção: benchmarks de players públicos, não médias setoriais auditadas.
-
-**Frequência de atualização de preço por canal BR [web]:**
-| Canal | Frequência típica |
-|---|---|
-| E-commerce (top players) | 2–12× por dia |
-| Físico com ESL | 1× por dia |
-| Físico com etiqueta papel | 1–2× por semana |
+Note: benchmarks from public company reports — not audited sector averages.

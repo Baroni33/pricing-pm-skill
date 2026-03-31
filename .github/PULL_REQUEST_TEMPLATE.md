@@ -1,40 +1,40 @@
-## O que esta contribuição faz
+## What this contribution does
 
-[Descrição clara do que foi adicionado, corrigido ou alterado]
+[Clear description of what was added, corrected or changed]
 
-## Arquivo(s) modificado(s)
+## File(s) modified
 
 - [ ] SKILL.md
 - [ ] pricing_kb_core.md
 - [ ] pricing_competitive.md
 - [ ] pricing_brazil.md
-- [ ] Outro: ___________
+- [ ] Other: ___________
 
-## Tipo de contribuição
+## Contribution type
 
-- [ ] Novo conceito / fórmula / benchmark
-- [ ] Correção de erro
-- [ ] Expansão de domínio existente
-- [ ] Novo domínio
-- [ ] Melhoria de protocolo (SKILL.md)
-- [ ] Documentação
+- [ ] New concept / formula / benchmark
+- [ ] Error correction
+- [ ] Existing domain expansion
+- [ ] New domain
+- [ ] Protocol improvement (SKILL.md)
+- [ ] Documentation
 
-## Fonte(s) utilizada(s)
+## Source(s) used
 
-[Liste todas as fontes primárias — mínimo uma por afirmação factual nova]
+[List all primary sources — minimum one per new factual claim]
 
-| Afirmação | Fonte | URL/DOI |
+| Claim | Source | URL/DOI |
 |---|---|---|
 | | | |
 
 ## Checklist
 
-- [ ] Todas as afirmações novas têm fonte primária verificável
-- [ ] Fontes não são exclusivamente material de marketing de vendors
-- [ ] Conteúdo segue estrutura de formatação dos arquivos existentes
-- [ ] Implicação de produto está presente para conceitos novos
-- [ ] Li o CONTRIBUTING.md antes de abrir este PR
+- [ ] All new claims have a verifiable primary source
+- [ ] Sources are not exclusively vendor marketing material
+- [ ] Content follows formatting conventions of existing files
+- [ ] Product implication is present for new concepts
+- [ ] I read CONTRIBUTING.md before opening this PR
 
-## Contexto adicional
+## Additional context
 
-[Qualquer informação que ajude na revisão]
+[Any information that helps with the review]

@@ -1,387 +1,396 @@
-# Pricing — Especificidades do Varejo Brasileiro (D19, mar/2026)
+# Pricing — Brazilian Retail Specifics (D19, Mar/2026)
 
-> Domínio 19 da base de conhecimento canônica de pricing.
-> Fonte: documentação operacional interna do setor de varejo brasileiro
-> + pesquisa web complementar (mar/2026).
-> Nenhum livro internacional cobre este material com profundidade operacional.
+> Domain 19 of the canonical pricing knowledge base.
+> Source: operational documentation from the Brazilian retail sector
+> + complementary web research (Mar/2026).
+> No international pricing book covers this material with operational depth.
+>
+> **Language note:** Technical terminology, formulas and regulatory references
+> are kept in Portuguese where translation would lose precision (PMZ, ICMS-ST,
+> MVA, PIS/COFINS). All explanations and context are in English.
 
 ---
 
-## Estrutura tributária — conceitos essenciais para pricing
+## Tax structure — essential concepts for pricing in Brazil
 
-### Por que a tributação é crítica para pricing no Brasil
+### Why taxation is critical for pricing in Brazil
 
-O sistema tributário brasileiro cria uma camada de complexidade que afeta
-diretamente o cálculo de margem, PMZ e preço de venda. Sistemas de pricing
-internacionais não tratam disso nativamente — é o principal gap de localização
-de qualquer ferramenta global no Brasil.
+The Brazilian tax system creates a layer of complexity that directly affects
+margin calculation, PMZ and selling price. International pricing systems do not
+handle this natively — it is the primary localization gap for any global tool
+operating in Brazil.
 
-### Impostos relevantes para o varejo
+### Key taxes for retail
 
-| Imposto | Natureza | Gera crédito para o varejo? |
+| Tax | Nature | Generates credit for retail? |
 |---|---|---|
-| IPI | Indireto | Não — incorporado ao custo bruto |
-| ICMS | Indireto | Sim (não ST) |
-| ICMS-ST | Substituição tributária | Não — incorporado ao custo |
-| PIS | Indireto | Sim (regime não cumulativo) |
-| COFINS | Indireto | Sim (regime não cumulativo) |
-| FCP | Sobre a venda | Não |
+| IPI (Excise tax) | Indirect | No — added to gross cost |
+| ICMS (State VAT) | Indirect | Yes (non-ST) |
+| ICMS-ST (Tax substitution) | Advance collection | No — added to cost |
+| PIS (Social contribution) | Indirect | Yes (non-cumulative regime) |
+| COFINS (Social contribution) | Indirect | Yes (non-cumulative regime) |
+| FCP (Poverty fund) | On sale | No |
 
-### ICMS-ST (Substituição Tributária)
+### ICMS-ST (Substituição Tributária — Tax Substitution)
 
-**Conceito:** O fabricante/importador recolhe antecipadamente o ICMS de toda a
-cadeia com base em uma MVA (Margem de Valor Agregado) presumida. O varejo que
-recebe mercadoria com ST não paga ICMS na saída — o imposto já foi recolhido.
+**Concept:** The manufacturer/importer pays ICMS for the entire chain in advance,
+based on a presumed MVA (Margem de Valor Agregado — Value Added Margin) defined
+by the state. Retailers receiving goods with ST do not pay ICMS on the sale —
+it has already been collected.
 
-**Fórmula de cálculo da ST:**
+**ST calculation formula:**
 ```
 ST = ((C × (1+IPI%) × (1+MVA%)) × (1−RBC%) × ICMS_P%) − (C × ICMS_I%)
 ```
-Onde: C = custo bruto, MVA = margem de valor agregado, RBC = redução da base de
-cálculo, ICMS_P = alíquota interna, ICMS_I = alíquota interestadual.
+Where: C = gross cost, MVA = value added margin, RBC = base reduction percentage,
+ICMS_P = internal (intra-state) rate, ICMS_I = interstate rate.
 
-**MVA ajustado para operações interestaduais:**
+**Adjusted MVA for interstate operations:**
 ```
 MVA_ajustado = [(1 + MVA_ST_original) × (1 − ALQ_inter) / (1 − ALQ_intra)] − 1
 ```
-Regra: se ALQ_intra < ALQ_inter, usar MVA original sem ajuste. Fonte: CONFAZ.
+Rule: if ALQ_intra < ALQ_inter, use original MVA without adjustment.
+Official source: CONFAZ (National Council of Finance Policy).
 
-### Regimes de PIS/COFINS
+### PIS/COFINS regimes
 
-| Regime | PIS | COFINS | Crédito permitido |
+| Regime | PIS | COFINS | Credit allowed |
 |---|---|---|---|
-| Cumulativo | 0,65% | 3% | Não |
-| Não cumulativo | 1,65% | 7,6% | Sim |
-| Monofásico | Recolhido na origem | — | Não |
+| Cumulative | 0.65% | 3% | No |
+| Non-cumulative | 1.65% | 7.6% | Yes |
+| Monophasic | Collected at source | — | No |
 
 ---
 
-## Estrutura de custos no varejo brasileiro
+## Cost structure in Brazilian retail
 
-### Hierarquia de conceitos de custo
+### Cost concept hierarchy
 
-| Conceito | Definição | Uso |
+| Concept | Definition | Use |
 |---|---|---|
-| Preço de compra / Valor negociado | Valor acordado com fornecedor, sem IPI | Geração de pedido |
-| Custo bruto (CB) | Preço de compra × (1 + IPI%) | Base para cálculo de impostos |
-| Custo líquido (CL) / CMV | CB menos impostos creditáveis | Cálculo de margem e PMZ |
+| Purchase price / Negotiated price | Agreed value with supplier, excluding IPI | Purchase order generation |
+| Gross cost (Custo Bruto / CB) | Purchase price × (1 + IPI%) | Base for tax calculations |
+| Net cost (Custo Líquido / CL) / COGS | CB minus creditable taxes | Margin and PMZ calculation |
 
-### Fórmulas de custo líquido por cenário tributário
+### Net cost formulas by tax scenario
 
-**Com ST + PIS/COFINS polifásico:**
+**With ST + polyphasic PIS/COFINS:**
 ```
 CL = C × (1+IPI%) + ST − PIS − COFINS
 ```
 
-**Com ST + PIS/COFINS monofásico:**
+**With ST + monophasic PIS/COFINS:**
 ```
 CL = C × (1+IPI%) + ST
 ```
 
-**Sem ST + PIS/COFINS polifásico:**
+**Without ST + polyphasic PIS/COFINS:**
 ```
 CL = C × (1+IPI%) − ICMS_c − PIS − COFINS
 ```
 
-**Sem ST + PIS/COFINS monofásico:**
+**Without ST + monophasic PIS/COFINS:**
 ```
 CL = C × (1+IPI%) − ICMS_c
 ```
 
 ---
 
-## PMZ — Preço Margem Zero
+## PMZ — Preço Margem Zero (Zero-Margin Price / Break-even Price)
 
-### Definição
+### Definition
 
-PMZ (Preço de Lucro Zero ou Breakeven Price) é o preço de venda bruto no qual
-a margem de contribuição é zero — cobre exatamente o custo líquido e os impostos
-da venda, sem sobrar nada em caixa. É o **floor absoluto de precificação** no
-varejo brasileiro.
+PMZ is the gross selling price at which the contribution margin is zero — it
+exactly covers the net cost and taxes on the sale, with nothing left in cash.
+It is the **absolute pricing floor** in Brazilian retail.
 
-### Derivação
+### Derivation
 
-Se Mg% = 1 − (CL/PVL) e PMZ é quando Mg% = 0:
+If Mg% = 1 − (CL/PVL) and PMZ occurs when Mg% = 0:
 ```
-CL = PVL = PMZ × (1 − Σ_impostos_na_venda)
-PMZ = CL / (1 − Σ_impostos_na_venda)
+CL = PVL = PMZ × (1 − Σ_taxes_on_sale)
+PMZ = CL / (1 − Σ_taxes_on_sale)
 ```
 
-### Determinação do Σ impostos sem dados fiscais diretos
+### Determining Σ taxes without direct fiscal data
 
 ```
-Σ_impostos = 1 − (PVL_vigente / PVB_vigente)
+Σ_taxes = 1 − (PVL_current / PVB_current)
 ```
-Usando preços vigentes do mesmo item na mesma loja. A estrutura fiscal não muda
-dentro da mesma UF.
+Using current prices for the same item in the same store. The tax structure
+does not change within the same Brazilian state (UF).
 
-### PMZ por cenário de venda
+### PMZ by sale scenario
 
-| Cenário | PVL |
+| Scenario | PVL (Net Selling Price) |
 |---|---|
-| Com ST + PIS/COFINS polifásico | PVB × (1 − PIS% − COFINS% − FCP%) |
-| Com ST + PIS/COFINS monofásico | PVB × (1 − FCP%) |
-| Sem ST + PIS/COFINS polifásico | PVB × (1 − PIS/COFINS% − ICMS_P% − FCP%) |
-| Sem ST + PIS/COFINS monofásico | PVB × (1 − ICMS_P% − FCP%) |
+| With ST + polyphasic PIS/COFINS | PVB × (1 − PIS% − COFINS% − FCP%) |
+| With ST + monophasic PIS/COFINS | PVB × (1 − FCP%) |
+| Without ST + polyphasic PIS/COFINS | PVB × (1 − PIS/COFINS% − ICMS_P% − FCP%) |
+| Without ST + monophasic PIS/COFINS | PVB × (1 − ICMS_P% − FCP%) |
 
-### PMZ com média ponderada de estoque
+**Legend:** PVB = Preço de Venda Bruto (gross selling price); PVL = Preço de
+Venda Líquido (net selling price, after deducting taxes on sale).
+
+### PMZ using weighted average inventory
 
 ```
-PMZ_novo = (PMZ₁ × E₁ + PMZ₂ × E₂) / (E₁ + E₂)
+PMZ_new = (PMZ₁ × I₁ + PMZ₂ × I₂) / (I₁ + I₂)
 ```
-Existe um PMZ por CD e um por loja, formados pelo estoque de cada unidade.
-PMZ médio da empresa = média ponderada pelo estoque de cada unidade (loja + CD).
+There is one PMZ per distribution center (CD) and one per store, formed by
+each unit's inventory. Company-wide average PMZ = weighted average by each
+unit's inventory (stores + DCs).
 
 ---
 
-## Margens no varejo brasileiro
+## Margins in Brazilian retail
 
-### Margem financeira (cash margin)
+### Financial margin (cash margin)
 
 ```
-MF = VB − IV − CMV = VL − CL
+MF (Margem Financeira) = VL − CL   [R$ amount]
 Mg% = MF / VL = (VL − CL) / VL = 1 − (CL / VL)
 ```
 
-### Simplificação operacional
+### Operational shortcut
 
 ```
 Mg% = 1 − (PMZ / PVB)
-PVB = PMZ / (1 − Mg%)   [formação de preço a partir da margem objetiva]
+PVB = PMZ / (1 − Mg%)   [price formation from target margin]
 ```
 
-### Markup vs margem
+### Markup vs margin
 
-Markup (PVB = Custo × (1 + markup%)) não é adequado para o varejo brasileiro
-com estrutura tributária completa — ignora os impostos na saída.
+Markup (PVB = Cost × (1 + markup%)) is not appropriate for Brazilian retail
+with a full tax structure — it ignores taxes on the sale.
 
-### Margem recomposta (com verba de sellout)
+### Recomposed margin (with sell-out trade fund)
 
-Em promoções com verba de sellout da indústria:
+In promotions with manufacturer sell-out funds (verba de sellout):
 ```
 MgR% = (MF + VSO) / PVL = (PVL × Mg% + VSO) / PVL
 ```
-Onde VSO = verba de sellout unitária × unidades vendidas no período.
+Where VSO = unit sell-out fund × units sold during the campaign period.
 
 ---
 
-## Nomenclatura de preços no varejo brasileiro
+## Brazilian retail price terminology
 
-| Conceito | Definição |
-|---|---|
-| Preço sugerido | Formado pela margem objetiva da categoria sobre o PMZ |
-| Preço psicológico | Ajustado para efeito perceptivo (9,99 ao invés de 10,01) |
-| Preço vigente | Preço praticado no PDV no momento atual (regular ou promocional) |
-| Preço regular | Não promocional; em regra é o preço sugerido ajustado psicologicamente |
-| Preço promocional | Dentro de uma dinâmica de ação de marketing para impulsionar venda |
-| PVB (Preço de Venda Bruto) | Preço faturado ao consumidor, incluindo impostos indiretos |
-| PVL (Preço de Venda Líquido) | PVB menos os impostos sobre a venda |
-| PMZ | PVB com margem zero; floor absoluto de precificação |
-| Margem objetiva | % atribuído a produtos de um nível mercadológico para formação de preço |
+| Portuguese term | English equivalent | Definition |
+|---|---|---|
+| Preço sugerido | Suggested price | Formed by applying the category's target margin to the PMZ |
+| Preço psicológico | Psychological price | Adjusted for perceptual effect (R$9.99 instead of R$10.01) |
+| Preço vigente | Current price | Price practiced at the POS right now (regular or promotional) |
+| Preço regular | Regular price | Non-promotional; typically the suggested price with psychological adjustment |
+| Preço promocional | Promotional price | Price set within a marketing action to drive sales |
+| PVB | Gross selling price | Price billed to the consumer, including indirect taxes |
+| PVL | Net selling price | PVB minus taxes on the sale |
+| PMZ | Zero-margin price | Gross price at zero margin; absolute floor |
+| Margem objetiva | Target margin | % assigned to products of a merchandise level for price formation |
 
 ---
 
-## Estratégias de precificação no varejo brasileiro
+## Pricing strategies in Brazilian retail
 
 ### EDLP vs High-Low
 
-**EDLP (Every Day Low Price):** Preço consistentemente baixo sem promoções
-frequentes. Proposta de valor baseada em previsibilidade e confiança.
+**EDLP (Every Day Low Price):** Consistently low price without frequent
+promotions. Value proposition based on predictability and trust.
 
-**High-Low:** Preços regulares mais altos com promoções frequentes e profundas.
-Gera tráfego mas erode a referência de preço ao longo do tempo.
+**High-Low:** Higher regular prices with frequent deep promotions. Generates
+traffic but erodes price reference over time.
 
-Não há recomendação universal — depende do posicionamento do varejista, perfil
-do shopper e dinâmica competitiva local.
+No universal recommendation — depends on retailer positioning, shopper
+profile and local competitive dynamics.
 
 ### PSM (Price Sensitivity Meter) — van Westendorp
 
-Quatro pontos críticos apurados em pesquisa com consumidores:
-- **Too Cheap:** tão baixo que gera dúvida sobre qualidade
-- **Cheap/Bargain:** percebido como barato mas aceitável
-- **Expensive:** começa a parecer caro
-- **Too Expensive:** preço inaceitável — rejeição
+Four critical points measured in consumer research:
+- **Too Cheap:** so low that quality is doubted
+- **Cheap/Bargain:** perceived as cheap but acceptable
+- **Expensive:** starting to seem expensive
+- **Too Expensive:** unacceptable price — rejection
 
-**OPP (Optimal Price Point):** Interseção entre "Too Cheap" e "Too Expensive" —
-preço com maior aceitabilidade líquida.
+**OPP (Optimal Price Point):** Intersection of "Too Cheap" and "Too Expensive"
+curves — the price with maximum net acceptability.
 
-### KVIs (Known Value Items) no varejo brasileiro
+### KVIs (Known Value Items) in Brazilian retail
 
-Critérios de identificação (em ordem):
-1. Filtro ABC — itens de maior faturamento
-2. Penetração de item — % de compradores que incluem o item na cesta
-3. Elasticidade — itens mais sensíveis a preço
-4. Posição competitiva — itens monitorados e comparados ativamente pelo shopper
-5. Clusterização por praça/perfil de loja
+Identification criteria (in order):
+1. ABC filter — highest revenue items
+2. Item penetration — % of shoppers including the item in their basket
+3. Elasticity — most price-sensitive items
+4. Competitive position — items actively compared by shoppers
+5. Clustering by trade area/store profile
 
 ---
 
-## Indicadores operacionais do varejo brasileiro
+## Brazilian retail operational indicators
 
 ### Sell-through
 ```
-Sell-through = (Vendido / Recebido) × 100
+Sell-through = (Sold / Received) × 100
 ```
-| Faixa | Avaliação |
+| Range | Assessment |
 |---|---|
-| 60–80% | Bom |
+| 60–80% | Good |
 | ≥ 80% | Ideal |
-| Sazonais | Quanto maior melhor — objetivo de zerar |
+| Seasonal items | Higher is better — aim to zero out |
 
 ### Sell in / Sell out / Sell through
-- **Sell in:** venda do fornecedor/indústria para o varejo (B2B)
-- **Sell out:** venda do varejo ao consumidor (B2C)
-- **Sell through:** % do que foi recebido (sell in) que foi vendido ao consumidor
+- **Sell in:** manufacturer/industry sale to retail (B2B)
+- **Sell out:** retail sale to end consumer (B2C)
+- **Sell through:** % of what was received (sell in) that was sold to the consumer
 
-### ROAS vs ROI promocional
-- **ROAS:** Receita atribuída / Custo da campanha (usa venda bruta)
-- **ROI:** (Receita × Margem − Custo) / Custo (usa margem — reflete rentabilidade real)
+### ROAS vs Promotional ROI
+- **ROAS:** Attributed revenue / Campaign cost (uses gross sales)
+- **ROI:** (Revenue × Margin − Cost) / Cost (uses margin — reflects real profitability)
 
 ---
 
-## Análise promocional no varejo brasileiro
+## Promotional analysis in Brazilian retail
 
 ### Uplift
 ```
-Uplift = Venda_promocional − Baseline_estimado
+Uplift = Promotional_sales − Estimated_baseline
 ```
-Medir por: tratamento vs controle (lojas/SKUs sem promo) ou baseline contrafactual.
-Antes/depois simples é metodologia fraca.
+Measure by: treatment vs control (stores/SKUs without promotion) or counterfactual
+baseline. Simple before/after is weak methodology.
 
-### Canibalização
+### Cannibalization
 ```
-Taxa de canibalização = Vendas perdidas nos substitutos / Vendas do item promocional
+Cannibalization rate = Lost sales in substitutes / Promoted item sales
 ```
-Medir via elasticidade cruzada e análise de cesta.
+Measure via cross-elasticity and basket analysis.
 
-### Halo e Horn
-- **Halo:** percepção positiva que se espalha ao sortimento adjacente
-- **Horn:** percepção negativa que contamina a categoria
-- **Halo líquido** = Halo bruto − Canibalização
+### Halo and Horn
+- **Halo:** positive perception spreading to adjacent assortment
+- **Horn:** negative perception contaminating the category
+- **Net halo** = Gross halo − Cannibalization
 
-### Ganho total da promoção
+### Total promotion gain
 ```
-ΔReceita_total = ΔReceita_item + ΔReceita_halo − ΔReceita_canibalização
-ΔCash_total    = ΔCash_item + ΔCash_halo − ΔCash_canibalização − Custo_verba
+ΔRevenue_total = ΔRevenue_item + ΔRevenue_halo − ΔRevenue_cannibalization
+ΔCash_total    = ΔCash_item + ΔCash_halo − ΔCash_cannibalization − Trade_fund_cost
 ```
 
-### Análise visual — gráfico de bolhas 4 quadrantes
+### Visual analysis — 4-quadrant bubble chart
 
-Eixo X = Δvenda% vs baseline; Eixo Y = Δmargem% vs baseline.
-Origem nos valores médios do agregado.
+X-axis = Δsales% vs baseline; Y-axis = Δmargin% vs baseline.
+Origin at aggregate average values.
 
-| Quadrante | Característica | Interpretação |
+| Quadrant | Characteristic | Interpretation |
 |---|---|---|
-| Q1 | ↑venda / ↑margem | Ideal — priorizar |
-| Q2 | ↑venda / ↓margem | Tráfego mas destrutivo — avaliar ROI |
-| Q3 | ↓venda / ↓margem | Ineficaz — eliminar |
-| Q4 | ↓venda / ↑margem | Margem preservada mas sem tráfego |
+| Q1 | ↑sales / ↑margin | Ideal — prioritize |
+| Q2 | ↑sales / ↓margin | Traffic but value-destroying — evaluate ROI |
+| Q3 | ↓sales / ↓margin | Ineffective — eliminate |
+| Q4 | ↓sales / ↑margin | Margin preserved but no traffic |
 
 ---
 
-## Sazonalidade no varejo brasileiro
+## Seasonality in Brazilian retail
 
-### Sazonalidade multiescala
+### Multi-scale seasonality
 
-| Escala | Padrão |
+| Scale | Pattern |
 |---|---|
-| Anual | Natal, Dia das Mães, Páscoa, Black Friday, Dia dos Pais |
-| Mensal | Concentração no início do mês (recebimento de salários) |
-| Semanal/intrassemanal | Fins de semana; padrões variam por categoria |
+| Annual | Christmas, Mother's Day, Easter, Black Friday, Father's Day |
+| Monthly | Concentration at the start of the month (payroll receipt) |
+| Weekly/intra-week | Weekends; patterns vary by category |
 
-### Índice sazonal diário
+### Daily seasonal index
 
-Razão entre a venda média de um dia específico e a venda média anual diária.
-Permite ajustar previsões e metas por dia do ano.
+Ratio of average sales on a specific day to the annual daily average. Enables
+forecast and target adjustment by day of the year.
 
-**Datas móveis (Páscoa, Carnaval):** Deslocam o pico de venda entre anos.
-O índice sazonal precisa ser ajustado por deslocamento temporal para evitar
-erro de forecast.
-
----
-
-## Markdown no varejo brasileiro
-
-**Contexto:** Remarcação progressiva para escoamento, especialmente em categorias
-sazonais (moda, eletrônicos, alimentos com validade).
-
-**Calendário progressivo:** A profundidade do desconto aumenta conforme o tempo
-restante da temporada e o sell-through acumulado. Considera:
-- Sell-through atual vs meta
-- Custo de capital do estoque parado
-- Custo de armazenagem
-- Risco de vencimento/obsolescência
-- Margem residual mínima aceitável (acima do PMZ)
-
-**Regra operacional:** comparar custo de capital + armazenagem + risco de não
-vender vs perda de margem pelo desconto adicional.
+**Moveable dates (Easter, Carnival):** Shift the sales peak between years.
+The seasonal index must be adjusted by temporal displacement to avoid forecast
+error.
 
 ---
 
-## Benchmarks do varejo brasileiro
+## Markdown in Brazilian retail
 
-### Margem bruta por segmento (referência — players públicos, não médias auditadas)
+**Context:** Progressive repricing for sell-off, especially in seasonal
+categories (fashion, electronics, foods with expiration dates).
 
-| Segmento | Faixa observada | Fonte |
+**Progressive calendar:** Discount depth increases with time remaining in the
+season and cumulative sell-through. Decision considers:
+- Current sell-through vs target
+- Capital cost of idle inventory
+- Storage cost
+- Expiration/obsolescence risk
+- Minimum acceptable residual margin (above PMZ)
+
+**Operational rule:** Compare capital cost + storage + risk of not selling vs
+margin loss from the additional discount.
+
+---
+
+## Brazilian retail benchmarks
+
+### Gross margin by segment (reference — public company reports, not audited averages)
+
+| Segment | Observed range | Source |
 |---|---|---|
-| Moda/Apparel | 50–65% | Renner 2025; IEMI/SBVC |
-| Farmácias | 30–38% | Nissei 2025; ABRAFARMA 2024 |
-| Eletroeletrônicos | 15–22% | Magalu 3T25 |
-| Material de construção | 25–32% | Quero-Quedo 2025 |
-| Supermercados/Grocery | 20–28% | ABRAS 2025 |
+| Fashion/Apparel | 50–65% | Renner 2025; IEMI/SBVC |
+| Pharmacies | 30–38% | Nissei 2025; ABRAFARMA 2024 |
+| Consumer electronics | 15–22% | Magalu 3Q25 |
+| Home improvement | 25–32% | Quero-Quero 2025 |
+| Supermarkets/Grocery | 20–28% | ABRAS 2025 |
 
-### Sell-through por segmento (referência operacional)
+### Sell-through by segment (operational reference)
 
-| Segmento | Referência | Observação |
+| Segment | Reference | Note |
 |---|---|---|
-| Moda | 60–75% em preço cheio | Full price na temporada |
-| Eletroeletrônicos | 85%+ | Giro rápido por obsolescência |
-| Alimentos perecíveis | 95%+ | Foco em quebra zero |
-| Sazonais | Quanto maior melhor | Objetivo de zerar |
+| Fashion | 60–75% at full price | Full-price during season |
+| Consumer electronics | 85%+ | Fast turnover due to obsolescence |
+| Perishable food | 95%+ | Focus on zero waste |
+| Seasonal items | Higher is better | Target: zero out |
 
-### Frequência de atualização de preço por canal
+### Price update frequency by channel
 
-| Canal | Frequência típica |
+| Channel | Typical frequency |
 |---|---|
-| E-commerce (top players) | 2–12× por dia |
-| Físico com ESL | 1× por dia |
-| Físico com etiqueta papel | 1–2× por semana |
+| E-commerce (top players) | 2–12× per day |
+| Physical store with ESL | 1× per day |
+| Physical store with paper label | 1–2× per week |
 
 ---
 
-## Estoque no varejo brasileiro
+## Inventory in Brazilian retail
 
-### Tipos de estoque
+### Inventory types
 
-| Conceito | Definição |
-|---|---|
-| Estoque disponível | Mercadoria em condições de venda |
-| Estoque negativo | Erro de entrada/saída — tratar como zero nas análises |
-| Estoque loja | Quantidade em cada unidade/loja |
-| Estoque CD disponível | Ainda não alocado/faturado para nenhuma loja |
-| Estoque CD alocado | Distribuído para loja, ainda não faturado |
-| Estoque CD faturado | NF de transferência já emitida |
-| Estoque em trânsito | Faturado com NF de frete emitida, em deslocamento CD→loja |
+| Concept (PT) | English equivalent | Definition |
+|---|---|---|
+| Estoque disponível | Available inventory | Goods fit for sale |
+| Estoque negativo | Negative inventory | Entry/exit error — treat as zero in analyses |
+| Estoque loja | Store inventory | Quantity at each store unit |
+| Estoque CD disponível | DC available inventory | Not yet allocated or invoiced to any store |
+| Estoque CD alocado | DC allocated inventory | Distributed to a store, not yet invoiced |
+| Estoque CD faturado | DC invoiced inventory | Transfer invoice already issued |
+| Estoque em trânsito | In-transit inventory | Invoiced with freight note issued, in transit DC→store |
 
-### Dados de venda confiáveis para pricing
+### Reliable sales data for pricing
 
-A venda recebida deve estar com estornos, cancelamentos e devoluções abatidos.
-Dados brutos de PDV sem esse tratamento corrompem qualquer análise de margem
-ou elasticidade.
+Sales data received must have reversals, cancellations and returns already
+deducted. Raw POS data without this treatment corrupts any margin or elasticity
+analysis.
 
 ---
 
-## Aspectos tributários — referências para verificação
+## Tax regulatory references
 
-**Portal Nacional da Substituição Tributária:** Referência oficial para MVA por
-produto e estado. Consultar para alíquotas atualizadas.
+**Portal Nacional da Substituição Tributária (CONFAZ):** Official reference
+for MVA by product and state. Consult for updated rates.
 
-**Convênio ICMS 142/18 (CONFAZ):** Base legal para ST. Regras de MVA ajustado.
+**Convênio ICMS 142/18 (CONFAZ):** Legal basis for ST. MVA adjustment rules.
 
-**Recuperação fiscal (ICMS-ST em transferências interestaduais):** Direito ao
-ressarcimento quando o preço efetivo de venda é inferior à base presumida (MVA).
-Fórmula e procedimento variam por UF — não há fórmula nacional única.
-Referência legal: STF RE 593.849.
+**ICMS-ST tax recovery in interstate transfers:** Right to reimbursement when
+the effective sale price to the consumer is below the presumed base (MVA).
+Formula and procedure vary by state — no single national formula exists.
+Legal reference: STF RE 593.849.
 
-**Limites do skill:** Este arquivo documenta os conceitos e fórmulas tributárias
-para pricing, não substitui consulta jurídica/fiscal para decisões de compliance.
+**Skill limits:** This file documents the tax concepts and formulas for pricing
+purposes. It does not replace legal/fiscal consultation for compliance decisions.
